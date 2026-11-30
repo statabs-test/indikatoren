@@ -31,14 +31,15 @@
     {"color": "#953735", visible: true}, /* dunkelrot*/
     {"color": "#661200", visible: true}, /* ... */
     {"color": "#B375AB", visible: true}, /* violet*/
-    {"color": "#672773", visible: true} /* dunktelviolet*/
+    {"color": "#672773", visible: true}, /* dunktelviolet*/
+        {"color": "#73B97C", visible: true} /* dunkelrot*/
     ],
     "legend": {
       "enabled": true,
       "layout": "horizontal",
       "verticalAlign": "top",
       "align": "left",
-      itemWidth: 120,
+      itemWidth: 110,
       //"x": 40,
     //"y": 65,    
       "itemStyle": {
