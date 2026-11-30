@@ -34,7 +34,7 @@
                     this.value = this.value.replace(/[^:]*:/, "");
   
                     //check for value that contains only spaces
-                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + sum + ')';
+                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + Math.round(sum) + ')';;
                     //else, if sum = 0, then it is assumed to be an intermediate title. return it bold
                     return "<b>" + this.value + "</b>";
                 }
@@ -52,7 +52,7 @@
       { "color": "#007a2f", index: 4, legendIndex: 0}, // dunkelgrün
       { "color": "#ffbb58", index: 3, legendIndex: 1}, // orange
       { "color": "#DC440E", index: 2, legendIndex: 2}, // rot
-      { "color": "#C8C8C8", index: 1, legendIndex: 3}, // hellgrau
+   //   { "color": "#C8C8C8", index: 1, legendIndex: 3}, // hellgrau
       { "color": "#6F6F6F", index: 0, legendIndex: 4}, // dunkelgrau
 
     ],
