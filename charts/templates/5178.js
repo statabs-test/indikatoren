@@ -3,7 +3,7 @@
         "chart": {
             marginLeft: 200,
             inverted: true,
-            height: 700,
+            height: 720,
         },
         plotOptions: {
             series: {
@@ -20,7 +20,7 @@
         "xAxis": {
             "type": "category",
             min: 0,
-            max: 34,
+            max: 46,
             "labels": {
                 align: "left",
                 x: -190,
