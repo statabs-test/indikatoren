@@ -2,7 +2,7 @@
     return {
         chart: {
             inverted: true,
-            height:520,
+            height:700,
         },
         plotOptions: {
             column: {
@@ -15,7 +15,7 @@
         xAxis: {
             type: "category",
             min: 0,
-            max: 14,
+            //max: 14,
             labels: {
                 formatter: function () {
                     //add sum of observations of visible series to the axis label
@@ -34,7 +34,7 @@
                     this.value = this.value.replace(/[^:]*:/, "");
   
                     //check for value that contains only spaces
-                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + sum + ')';
+                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + Math.round(sum) + ')';
                     //else, if sum = 0, then it is assumed to be an intermediate title. return it bold
                     return "<b>" + this.value + "</b>";
                 }
