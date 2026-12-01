@@ -1,13 +1,37 @@
-﻿2023	Ja	 Nein	 Keine Angabe
-Abfall trennen	1422	288	344
-ÖV/Velo nutzen	1378	331	344
-Wenig Lebensmittel, Essen wegwerfen	1327	383	344
-Lokale/saisonale Produkte kaufen	1074	635	344
-Wenig oder gar nicht Auto fahren	1055	654	344
-Im Winter wenig heizen	1009	701	344
-Allgemein wenig konsumieren (z. B. Kleider, Elektronik)	990	720	344
-Wenig Fleisch konsumieren	987	723	344
-Flugreisen reduzieren	885	825	344
-Warmwasser sparen	809	901	344
-Anderes	130	1580	344
-Nichts	42	1668	344
+﻿	Ja	 Nein	 Keine Angabe
+2023: Abfall trennen	1422	288	344
+2026: Abfall trennen	1690	357	279
+.			
+2023: ÖV/Velo nutzen	1378	331	344
+2026: ÖV/Velo nutzen	1659	389	279
+..			
+2023: Foodwaste minimieren	1327	383	344
+2026: Foodwaste minimieren	1451	597	279
+...			
+2023: Lokale/sais. Produkte	1074	635	344
+2026: Lokale/sais. Produkte	1099	949	279
+....			
+2023: Autonutzung minimieren	1055	654	344
+2026: Autonutzung minimieren	1168	880	279
+.....			
+2023: Wenig heizen	1009	701	344
+2026: Wenig heizen	856	1192	279
+......			
+2023: Allg. Konsum minimieren	990	720	344
+2026: Allg. Konsum minimieren	1052	996	279
+.......			
+2023: Wenig Fleisch	987	723	344
+2026: Wenig Fleisch	930	1118	279
+........			
+2023: Flugreisen reduzieren	885	825	344
+2026: Flugreisen reduzieren	885	1162	279
+.........			
+2023: Warmwasser sparen	809	901	344
+2026: Warmwasser sparen	686	1362	279
+..........			
+2023: Anderes	130	1580	344
+2026: Anderes	80	1968	279
+...........			
+2023: Nichts	42	1668	344
+2026: Nichts	37	2011	279
+
