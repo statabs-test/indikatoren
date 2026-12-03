@@ -320,22 +320,10 @@
         "whiteSpace": "nowrap",
         "textOverflow": "none"
       },
-      "formatter": function() {
-                //add sum of observations of visible series to the axis label
-                var allVisibleSeries = this.chart.series.filter(function(val, i, arr){
-                    return val.visible;
-                });
-                var indexOfCurrentValue = this.axis.names.indexOf(this.value);
-                var sum = allVisibleSeries.reduce(function(accumulator, series, index, arr){
-                    return accumulator + series.yData[indexOfCurrentValue];
-                }, 0);
-                //use N if all series are visible, otherwise use n
-                var nString = (this.chart.series.length == allVisibleSeries.length) ? 'N=' : 'n='; 
-                var formattedSum = Highcharts.numberFormat(sum, 0, ",", "")
-            	return this.value.replace(" ", "<br/>") + '<br/>(' + nString + formattedSum + ')';
-            },
-      "align": "left",
-      "x": -60
+      "formatter": function () {
+          // überschreibt formatter in template -> nur namen der datenreihen ausgeben, keine N=
+         return this.value;
+        }
     },
     "max": 9,
     "tickInterval": 1

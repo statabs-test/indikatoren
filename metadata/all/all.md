@@ -2562,3 +2562,4 @@ id | visible | visibleInPortal | indikatorenset
 22564 | true | true | Schluesselindikatoren
 22565 | true | true | Schluesselindikatoren
 22566 | true | true | Schluesselindikatoren
+22587 | true | true | Stadtteilrichtplan Gundeldingen

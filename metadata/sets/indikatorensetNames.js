@@ -19,6 +19,7 @@ var indikatorensetNames = [
 	"Steuern",
 	"Stadtklimakonzept",
 	"Schluesselindikatoren",
+	"Stadtteilrichtplan Gundeldingen",
 	"Wohnraumentwicklung",
 	"Gesellschaftlicher-Zusammenhalt",
 	"Wohnviertel",
