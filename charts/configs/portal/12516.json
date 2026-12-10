@@ -6,100 +6,104 @@
       "legendIndex": 0,
       "data": [
         [
-          "Sauberkeit",
-          841
-        ],
-        [
-          "Öffentliche Sicherheit",
-          549
-        ],
-        [
-          "Luftqualität",
-          475
-        ],
-        [
-          "Abfallbeseitigung",
-          1059
+          "ÖV-Angebot",
+          1502
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          1137
-        ],
-        [
-          "Grünanlagen, Parks",
-          889
-        ],
-        [
-          "Gesundheitsversorgung",
-          913
-        ],
-        [
-          "Verkehrssicherheit",
-          498
-        ],
-        [
-          "ÖV-Angebot",
-          1391
-        ],
-        [
-          "Lärmsituation",
-          512
+          1333
         ],
         [
           "Einkaufsmögl. im Kanton",
-          1042
+          1202
         ],
         [
-          "Gebäude, Strassenbild",
-          475
+          "Abfallbeseitigung",
+          1148
+        ],
+        [
+          "Gesundheitsversorgung",
+          1091
+        ],
+        [
+          "Grünanlagen, Parks",
+          1022
+        ],
+        [
+          "Sauberkeit",
+          965.34517
         ],
         [
           "Kulturangebot",
-          743
+          781.68125
         ],
         [
-          "Wohnungsangebot",
-          289
-        ],
-        [
-          "Angebot für Jugendliche",
-          204
-        ],
-        [
-          "Behinderteneinrichtungen",
-          213
-        ],
-        [
-          "Senioreneinrichtungen",
-          302
-        ],
-        [
-          "Barrierefreiheit",
-          346
-        ],
-        [
-          "Quartierleben",
-          481
-        ],
-        [
-          "Arbeitsplatzangebot",
-          291
+          "Öffentliche Sicherheit",
+          654.45922
         ],
         [
           "Schulen, Bildung",
-          478
+          612.71391
+        ],
+        [
+          "Verkehrssicherheit",
+          576.4088
+        ],
+        [
+          "Lärmsituation",
+          568.4938
+        ],
+        [
+          "Gebäude, Strassenbild",
+          565.28671
+        ],
+        [
+          "Luftqualität",
+          559.32072
+        ],
+        [
+          "Quartierleben",
+          542.67829
         ],
         [
           "Sportanlagen",
-          447
-        ],
-        [
-          "Zusammensetz. Bev.",
-          377
+          518.04996
         ],
         [
           "Kinderbetreuung",
-          273
+          409.2847
+        ],
+        [
+          "Zusammensetz. Bev.",
+          401.20717
+        ],
+        [
+          "Barrierefreiheit",
+          365.99652
+        ],
+        [
+          "Senioreneinrichtungen",
+          324.7102
+        ],
+        [
+          "Wohnungsangebot",
+          277.26799
+        ],
+        [
+          "Behinderteneinrichtungen",
+          241.9206
+        ],
+        [
+          "Angebot für Jugendliche",
+          237.21089
+        ],
+        [
+          "Angebot für Migranten",
+          196.56791
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          155.05429
         ]
       ],
       "pointStart": 0,
@@ -112,100 +116,104 @@
       "legendIndex": 1,
       "data": [
         [
-          "Sauberkeit",
-          757
-        ],
-        [
-          "Öffentliche Sicherheit",
-          972
-        ],
-        [
-          "Luftqualität",
-          983
-        ],
-        [
-          "Abfallbeseitigung",
-          690
+          "ÖV-Angebot",
+          647.12515
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          695
-        ],
-        [
-          "Grünanlagen, Parks",
-          828
-        ],
-        [
-          "Gesundheitsversorgung",
-          815
-        ],
-        [
-          "Verkehrssicherheit",
-          1021
-        ],
-        [
-          "ÖV-Angebot",
-          470
-        ],
-        [
-          "Lärmsituation",
-          885
+          772.93876
         ],
         [
           "Einkaufsmögl. im Kanton",
-          734
+          877.02393
         ],
         [
-          "Gebäude, Strassenbild",
-          995
+          "Abfallbeseitigung",
+          849.53151
+        ],
+        [
+          "Gesundheitsversorgung",
+          878.99146
+        ],
+        [
+          "Grünanlagen, Parks",
+          938.34935
+        ],
+        [
+          "Sauberkeit",
+          931.29557
         ],
         [
           "Kulturangebot",
-          824
+          981.4518
         ],
         [
-          "Wohnungsangebot",
-          626
-        ],
-        [
-          "Angebot für Jugendliche",
-          568
-        ],
-        [
-          "Behinderteneinrichtungen",
-          501
-        ],
-        [
-          "Senioreneinrichtungen",
-          653
-        ],
-        [
-          "Barrierefreiheit",
-          796
-        ],
-        [
-          "Quartierleben",
-          954
-        ],
-        [
-          "Arbeitsplatzangebot",
-          693
+          "Öffentliche Sicherheit",
+          1095
         ],
         [
           "Schulen, Bildung",
-          622
+          649.61238
+        ],
+        [
+          "Verkehrssicherheit",
+          1179
+        ],
+        [
+          "Lärmsituation",
+          1069
+        ],
+        [
+          "Gebäude, Strassenbild",
+          1192
+        ],
+        [
+          "Luftqualität",
+          1142
+        ],
+        [
+          "Quartierleben",
+          1161
         ],
         [
           "Sportanlagen",
-          784
-        ],
-        [
-          "Zusammensetz. Bev.",
-          981
+          938.71175
         ],
         [
           "Kinderbetreuung",
-          418
+          479.4828
+        ],
+        [
+          "Zusammensetz. Bev.",
+          1056
+        ],
+        [
+          "Barrierefreiheit",
+          938.53616
+        ],
+        [
+          "Senioreneinrichtungen",
+          687.66438
+        ],
+        [
+          "Wohnungsangebot",
+          764.9815
+        ],
+        [
+          "Behinderteneinrichtungen",
+          517.85051
+        ],
+        [
+          "Angebot für Jugendliche",
+          629.01613
+        ],
+        [
+          "Angebot für Migranten",
+          500.46422
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          304.73408
         ]
       ],
       "pointStart": 0,
@@ -218,100 +226,104 @@
       "legendIndex": 2,
       "data": [
         [
-          "Sauberkeit",
-          287
-        ],
-        [
-          "Öffentliche Sicherheit",
-          310
-        ],
-        [
-          "Luftqualität",
-          322
-        ],
-        [
-          "Abfallbeseitigung",
-          163
+          "ÖV-Angebot",
+          80.22397
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          121
-        ],
-        [
-          "Grünanlagen, Parks",
-          191
-        ],
-        [
-          "Gesundheitsversorgung",
-          122
-        ],
-        [
-          "Verkehrssicherheit",
-          313
-        ],
-        [
-          "ÖV-Angebot",
-          73
-        ],
-        [
-          "Lärmsituation",
-          390
+          154.3232
         ],
         [
           "Einkaufsmögl. im Kanton",
-          137
+          126.65552
         ],
         [
-          "Gebäude, Strassenbild",
-          275
+          "Abfallbeseitigung",
+          186.18169
+        ],
+        [
+          "Gesundheitsversorgung",
+          157.12234
+        ],
+        [
+          "Grünanlagen, Parks",
+          221.55528
+        ],
+        [
+          "Sauberkeit",
+          276.46875
         ],
         [
           "Kulturangebot",
-          165
+          183.6108
         ],
         [
-          "Wohnungsangebot",
-          558
-        ],
-        [
-          "Angebot für Jugendliche",
-          197
-        ],
-        [
-          "Behinderteneinrichtungen",
-          155
-        ],
-        [
-          "Senioreneinrichtungen",
-          138
-        ],
-        [
-          "Barrierefreiheit",
-          235
-        ],
-        [
-          "Quartierleben",
-          241
-        ],
-        [
-          "Arbeitsplatzangebot",
-          246
+          "Öffentliche Sicherheit",
+          353.96511
         ],
         [
           "Schulen, Bildung",
-          115
+          94.96897
+        ],
+        [
+          "Verkehrssicherheit",
+          400.47354
+        ],
+        [
+          "Lärmsituation",
+          413.36506
+        ],
+        [
+          "Gebäude, Strassenbild",
+          282.20402
+        ],
+        [
+          "Luftqualität",
+          360.79173
+        ],
+        [
+          "Quartierleben",
+          231.59753
         ],
         [
           "Sportanlagen",
-          241
-        ],
-        [
-          "Zusammensetz. Bev.",
-          212
+          271.57579
         ],
         [
           "Kinderbetreuung",
-          161
+          120.67208
+        ],
+        [
+          "Zusammensetz. Bev.",
+          177.20965
+        ],
+        [
+          "Barrierefreiheit",
+          184.48504
+        ],
+        [
+          "Senioreneinrichtungen",
+          151.66505
+        ],
+        [
+          "Wohnungsangebot",
+          616.52384
+        ],
+        [
+          "Behinderteneinrichtungen",
+          130.11087
+        ],
+        [
+          "Angebot für Jugendliche",
+          234.38575
+        ],
+        [
+          "Angebot für Migranten",
+          188.06721
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          156.54627
         ]
       ],
       "pointStart": 0,
@@ -324,100 +336,104 @@
       "legendIndex": 3,
       "data": [
         [
-          "Sauberkeit",
-          91
-        ],
-        [
-          "Öffentliche Sicherheit",
-          106
-        ],
-        [
-          "Luftqualität",
-          79
-        ],
-        [
-          "Abfallbeseitigung",
-          53
+          "ÖV-Angebot",
+          15.50137
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          31
-        ],
-        [
-          "Grünanlagen, Parks",
-          45
-        ],
-        [
-          "Gesundheitsversorgung",
-          27
-        ],
-        [
-          "Verkehrssicherheit",
-          90
-        ],
-        [
-          "ÖV-Angebot",
-          29
-        ],
-        [
-          "Lärmsituation",
-          162
+          17.85583
         ],
         [
           "Einkaufsmögl. im Kanton",
-          15
+          15.45498
         ],
         [
-          "Gebäude, Strassenbild",
-          65
+          "Abfallbeseitigung",
+          39.96914
+        ],
+        [
+          "Gesundheitsversorgung",
+          28.42701
+        ],
+        [
+          "Grünanlagen, Parks",
+          48.95467
+        ],
+        [
+          "Sauberkeit",
+          78.64556
         ],
         [
           "Kulturangebot",
-          15
+          18.14831
         ],
         [
-          "Wohnungsangebot",
-          162
-        ],
-        [
-          "Angebot für Jugendliche",
-          40
-        ],
-        [
-          "Behinderteneinrichtungen",
-          25
-        ],
-        [
-          "Senioreneinrichtungen",
-          24
-        ],
-        [
-          "Barrierefreiheit",
-          25
-        ],
-        [
-          "Quartierleben",
-          30
-        ],
-        [
-          "Arbeitsplatzangebot",
-          68
+          "Öffentliche Sicherheit",
+          104.95156
         ],
         [
           "Schulen, Bildung",
-          41
+          16.9546
+        ],
+        [
+          "Verkehrssicherheit",
+          82.53687
+        ],
+        [
+          "Lärmsituation",
+          175.78503
+        ],
+        [
+          "Gebäude, Strassenbild",
+          38.37562
+        ],
+        [
+          "Luftqualität",
+          61.9639
+        ],
+        [
+          "Quartierleben",
+          40.73707
         ],
         [
           "Sportanlagen",
-          45
-        ],
-        [
-          "Zusammensetz. Bev.",
-          51
+          39.54842
         ],
         [
           "Kinderbetreuung",
-          43
+          21.59055
+        ],
+        [
+          "Zusammensetz. Bev.",
+          40.05875
+        ],
+        [
+          "Barrierefreiheit",
+          40.26876
+        ],
+        [
+          "Senioreneinrichtungen",
+          16.51914
+        ],
+        [
+          "Wohnungsangebot",
+          215.0747
+        ],
+        [
+          "Behinderteneinrichtungen",
+          26.52084
+        ],
+        [
+          "Angebot für Jugendliche",
+          27.99565
+        ],
+        [
+          "Angebot für Migranten",
+          47.84268
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          41.19031
         ]
       ],
       "pointStart": 0,
@@ -430,100 +446,104 @@
       "legendIndex": 5,
       "data": [
         [
-          "Sauberkeit",
-          7
-        ],
-        [
-          "Öffentliche Sicherheit",
-          35
-        ],
-        [
-          "Luftqualität",
-          120
-        ],
-        [
-          "Abfallbeseitigung",
-          14
+          "ÖV-Angebot",
+          18.79775
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          7
-        ],
-        [
-          "Grünanlagen, Parks",
-          15
-        ],
-        [
-          "Gesundheitsversorgung",
-          86
-        ],
-        [
-          "Verkehrssicherheit",
-          36
-        ],
-        [
-          "ÖV-Angebot",
-          16
-        ],
-        [
-          "Lärmsituation",
-          24
+          9.90683
         ],
         [
           "Einkaufsmögl. im Kanton",
-          36
+          22.35599
         ],
         [
-          "Gebäude, Strassenbild",
-          125
+          "Abfallbeseitigung",
+          26.28828
+        ],
+        [
+          "Gesundheitsversorgung",
+          103.49869
+        ],
+        [
+          "Grünanlagen, Parks",
+          32.63519
+        ],
+        [
+          "Sauberkeit",
+          11.1206
         ],
         [
           "Kulturangebot",
-          191
+          249.93574
         ],
         [
-          "Wohnungsangebot",
-          243
-        ],
-        [
-          "Angebot für Jugendliche",
-          834
-        ],
-        [
-          "Behinderteneinrichtungen",
-          960
-        ],
-        [
-          "Senioreneinrichtungen",
-          750
-        ],
-        [
-          "Barrierefreiheit",
-          456
-        ],
-        [
-          "Quartierleben",
-          233
-        ],
-        [
-          "Arbeitsplatzangebot",
-          553
+          "Öffentliche Sicherheit",
+          50.81973
         ],
         [
           "Schulen, Bildung",
-          534
+          666.35463
+        ],
+        [
+          "Verkehrssicherheit",
+          23.32704
+        ],
+        [
+          "Lärmsituation",
+          23.05195
+        ],
+        [
+          "Gebäude, Strassenbild",
+          149.20524
+        ],
+        [
+          "Luftqualität",
+          123.4691
+        ],
+        [
+          "Quartierleben",
+          237.17257
         ],
         [
           "Sportanlagen",
-          390
-        ],
-        [
-          "Zusammensetz. Bev.",
-          268
+          419.56109
         ],
         [
           "Kinderbetreuung",
-          784
+          865.29414
+        ],
+        [
+          "Zusammensetz. Bev.",
+          432.46659
+        ],
+        [
+          "Barrierefreiheit",
+          631.57137
+        ],
+        [
+          "Senioreneinrichtungen",
+          957.7731
+        ],
+        [
+          "Wohnungsangebot",
+          279.83442
+        ],
+        [
+          "Behinderteneinrichtungen",
+          1186
+        ],
+        [
+          "Angebot für Jugendliche",
+          978.02836
+        ],
+        [
+          "Angebot für Migranten",
+          1136
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          1245
         ]
       ],
       "pointStart": 0,
@@ -536,100 +556,104 @@
       "legendIndex": 6,
       "data": [
         [
-          "Sauberkeit",
-          39
-        ],
-        [
-          "Öffentliche Sicherheit",
-          38
-        ],
-        [
-          "Luftqualität",
-          36
-        ],
-        [
-          "Abfallbeseitigung",
-          35
+          "ÖV-Angebot",
+          24.81032
         ],
         [
           "Einkaufsmögl. am Wohnort",
-          28
-        ],
-        [
-          "Grünanlagen, Parks",
-          32
-        ],
-        [
-          "Gesundheitsversorgung",
-          43
-        ],
-        [
-          "Verkehrssicherheit",
-          44
-        ],
-        [
-          "ÖV-Angebot",
-          29
-        ],
-        [
-          "Lärmsituation",
-          41
+          16.00463
         ],
         [
           "Einkaufsmögl. im Kanton",
-          28
+          22.53768
         ],
         [
-          "Gebäude, Strassenbild",
-          44
+          "Abfallbeseitigung",
+          30.60223
+        ],
+        [
+          "Gesundheitsversorgung",
+          25.12548
+        ],
+        [
+          "Grünanlagen, Parks",
+          25.5749
+        ],
+        [
+          "Sauberkeit",
+          33.22081
         ],
         [
           "Kulturangebot",
-          47
+          36.86056
         ],
         [
-          "Wohnungsangebot",
-          46
-        ],
-        [
-          "Angebot für Jugendliche",
-          55
-        ],
-        [
-          "Behinderteneinrichtungen",
-          51
-        ],
-        [
-          "Senioreneinrichtungen",
-          52
-        ],
-        [
-          "Barrierefreiheit",
-          45
-        ],
-        [
-          "Quartierleben",
-          37
-        ],
-        [
-          "Arbeitsplatzangebot",
-          48
+          "Öffentliche Sicherheit",
+          26.94538
         ],
         [
           "Schulen, Bildung",
-          39
+          30.2433
+        ],
+        [
+          "Verkehrssicherheit",
+          26.17728
+        ],
+        [
+          "Lärmsituation",
+          35.67708
+        ],
+        [
+          "Gebäude, Strassenbild",
+          26.12434
+        ],
+        [
+          "Luftqualität",
+          40.64719
+        ],
+        [
+          "Quartierleben",
+          28.58417
         ],
         [
           "Sportanlagen",
-          46
-        ],
-        [
-          "Zusammensetz. Bev.",
-          39
+          33.49042
         ],
         [
           "Kinderbetreuung",
-          29
+          37.39703
+        ],
+        [
+          "Zusammensetz. Bev.",
+          32.75392
+        ],
+        [
+          "Barrierefreiheit",
+          40.80402
+        ],
+        [
+          "Senioreneinrichtungen",
+          33.08786
+        ],
+        [
+          "Wohnungsangebot",
+          26.80203
+        ],
+        [
+          "Behinderteneinrichtungen",
+          35.39522
+        ],
+        [
+          "Angebot für Jugendliche",
+          42.71053
+        ],
+        [
+          "Angebot für Migranten",
+          48.42494
+        ],
+        [
+          "Angebot für LGBTIQ+-Personen",
+          29.11375
         ]
       ],
       "pointStart": 0,
@@ -673,13 +697,12 @@
                     this.value = this.value.replace(/[^:]*:/, "");
   
                     //check for value that contains only spaces
-                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + sum + ')';
+                    if (sum != 0) return (this.value.replace(/\s/g, "") == "") ? this.value : this.value + ' (' + nString + Math.round(sum) + ')';
                     //else, if sum = 0, then it is assumed to be an intermediate title. return it bold
                     return "<b>" + this.value + "</b>";
                 }
     },
-    "min": 0,
-    "max": 14
+    "min": 0
   },
   "chart": {
     "events": {
@@ -691,7 +714,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -706,21 +737,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function() {
@@ -740,7 +857,7 @@
     "borderColor": "#ffffff",
     "backgroundColor": "#ffffff",
     "width": null,
-    "height": 533,
+    "height": 713,
     "spacing": [
       10,
       10,
@@ -771,7 +888,7 @@
       "color": "#000000"
     },
     "align": "left",
-    "text": "«Wie zufrieden sind Sie mit den folgenden Aspekten an Ihrem Wohnort?», nur Personen mit Angaben zur Wichtigkeit, Basel-Stadt, 2023"
+    "text": "«Wie zufrieden sind Sie mit den folgenden Aspekten an Ihrem Wohnort?», nur Personen mit Angaben zur Wichtigkeit, Basel-Stadt, 2026"
   },
   "navigation": {
     "menuItemStyle": {

@@ -2548,3 +2548,28 @@ id | visible | visibleInPortal | indikatorenset
 22467 | true | false | Richtplan (Print)
 22468 | true | false | Richtplan (Print)
 22540 | true | true | 
+22602 | true | false | Bevölkerungsbefragung
+22603 | true | true | Bevölkerungsbefragung
+22604 | true | true | Bevölkerungsbefragung
+22605 | true | false | Bevölkerungsbefragung
+22606 | true | false | Bevölkerungsbefragung
+22607 | true | false | Bevölkerungsbefragung
+22608 | true | false | Bevölkerungsbefragung
+22609 | true | false | Bevölkerungsbefragung
+22610 | true | true | Bevölkerungsbefragung
+22611 | true | true | Bevölkerungsbefragung
+22612 | true | false | Bevölkerungsbefragung
+22613 | true | true | Bevölkerungsbefragung
+22614 | true | true | Bevölkerungsbefragung
+22615 | true | false | Bevölkerungsbefragung
+22616 | true | false | Bevölkerungsbefragung
+22617 | true | false | Bevölkerungsbefragung
+22618 | true | false | Bevölkerungsbefragung
+22619 | true | false | Bevölkerungsbefragung
+22620 | true | true | Bevölkerungsbefragung
+22621 | true | false | Bevölkerungsbefragung
+22622 | true | false | Bevölkerungsbefragung
+22623 | true | false | Bevölkerungsbefragung
+22624 | true | true | Bevölkerungsbefragung
+22625 | true | true | Bevölkerungsbefragung
+22628 | true | true | Bevölkerungsbefragung

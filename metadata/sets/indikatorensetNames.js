@@ -18,6 +18,7 @@ var indikatorensetNames = [
 	"Umwelt",
 	"Steuern",
 	"Stadtklimakonzept",
+	"Bevölkerungsbefragung",
 	"Wohnraumentwicklung",
 	"Gesellschaftlicher-Zusammenhalt",
 	"Wohnviertel",

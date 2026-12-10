@@ -14,6 +14,10 @@
           1391
         ],
         [
+          "2026: ÖV-Angebot",
+          1502
+        ],
+        [
           " ",
           null
         ],
@@ -24,6 +28,10 @@
         [
           "2023: Einkaufsmögl. am Wohnort",
           1137
+        ],
+        [
+          "2026: Einkaufsmögl. am Wohnort",
+          1333
         ],
         [
           "  ",
@@ -38,6 +46,10 @@
           1042
         ],
         [
+          "2026: Einkaufsmögl. im Kanton",
+          1202
+        ],
+        [
           "   ",
           null
         ],
@@ -48,6 +60,10 @@
         [
           "2023: Abfallbeseitigung",
           1059
+        ],
+        [
+          "2026: Abfallbeseitigung",
+          1148
         ],
         [
           "    ",
@@ -62,6 +78,10 @@
           913
         ],
         [
+          "2026: Gesundheitsversorgung",
+          1091
+        ],
+        [
           "     ",
           null
         ],
@@ -72,6 +92,10 @@
         [
           "2023: Parks, Grünanlagen",
           889
+        ],
+        [
+          "2026: Parks, Grünanlagen",
+          1022
         ],
         [
           "      ",
@@ -86,6 +110,10 @@
           841
         ],
         [
+          "2026: Sauberkeit",
+          965
+        ],
+        [
           "       ",
           null
         ],
@@ -96,6 +124,10 @@
         [
           "2023: Kulturangebot",
           743
+        ],
+        [
+          "2026: Kulturangebot",
+          782
         ],
         [
           "        ",
@@ -110,6 +142,10 @@
           498
         ],
         [
+          "2026: Verkehrssicherheit",
+          576
+        ],
+        [
           "         ",
           null
         ],
@@ -120,6 +156,10 @@
         [
           "2023: Öffentliche Sicherheit",
           549
+        ],
+        [
+          "2026: Öffentliche Sicherheit",
+          654
         ],
         [
           "          ",
@@ -134,6 +174,10 @@
           475
         ],
         [
+          "2026: Gebäude\u002FStrassenbild",
+          565
+        ],
+        [
           "           ",
           null
         ],
@@ -144,6 +188,10 @@
         [
           "2023: Quartierleben",
           481
+        ],
+        [
+          "2026: Quartierleben",
+          543
         ],
         [
           "            ",
@@ -158,6 +206,10 @@
           475
         ],
         [
+          "2026: Luftqualität",
+          559
+        ],
+        [
           "             ",
           null
         ],
@@ -168,6 +220,10 @@
         [
           "2023: Zusammensetz. Bev.",
           377
+        ],
+        [
+          "2026: Zusammensetz. Bev.",
+          401
         ],
         [
           "              ",
@@ -182,12 +238,20 @@
           512
         ],
         [
+          "2026: Lärmsituation",
+          568
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           447
+        ],
+        [
+          "2026: Sportanlagen",
+          518
         ],
         [
           "                ",
@@ -202,6 +266,10 @@
           478
         ],
         [
+          "2026: Schulen, Bildung",
+          613
+        ],
+        [
           "                 ",
           null
         ],
@@ -210,19 +278,11 @@
           346
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          366
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          264
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          291
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -232,6 +292,10 @@
         [
           "2023: Senioreneinrichtungen",
           302
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          325
         ],
         [
           "                    ",
@@ -246,6 +310,10 @@
           289
         ],
         [
+          "2026: Wohnungsangebot",
+          277
+        ],
+        [
           "                     ",
           null
         ],
@@ -256,6 +324,10 @@
         [
           "2023: Jugendeinrichtungen",
           204
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          237
         ],
         [
           "                      ",
@@ -270,6 +342,10 @@
           273
         ],
         [
+          "2026: Kinderbetreuung",
+          409
+        ],
+        [
           "                       ",
           null
         ],
@@ -280,6 +356,26 @@
         [
           "2023: Behinderteneinrichtungen",
           213
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          242
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          197
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          155
         ]
       ],
       "pointStart": 0,
@@ -300,6 +396,10 @@
           470
         ],
         [
+          "2026: ÖV-Angebot",
+          647
+        ],
+        [
           " ",
           null
         ],
@@ -310,6 +410,10 @@
         [
           "2023: Einkaufsmögl. am Wohnort",
           695
+        ],
+        [
+          "2026: Einkaufsmögl. am Wohnort",
+          773
         ],
         [
           "  ",
@@ -324,6 +428,10 @@
           734
         ],
         [
+          "2026: Einkaufsmögl. im Kanton",
+          877
+        ],
+        [
           "   ",
           null
         ],
@@ -334,6 +442,10 @@
         [
           "2023: Abfallbeseitigung",
           690
+        ],
+        [
+          "2026: Abfallbeseitigung",
+          850
         ],
         [
           "    ",
@@ -348,6 +460,10 @@
           815
         ],
         [
+          "2026: Gesundheitsversorgung",
+          879
+        ],
+        [
           "     ",
           null
         ],
@@ -358,6 +474,10 @@
         [
           "2023: Parks, Grünanlagen",
           828
+        ],
+        [
+          "2026: Parks, Grünanlagen",
+          938
         ],
         [
           "      ",
@@ -372,6 +492,10 @@
           757
         ],
         [
+          "2026: Sauberkeit",
+          931
+        ],
+        [
           "       ",
           null
         ],
@@ -382,6 +506,10 @@
         [
           "2023: Kulturangebot",
           824
+        ],
+        [
+          "2026: Kulturangebot",
+          981
         ],
         [
           "        ",
@@ -396,6 +524,10 @@
           1021
         ],
         [
+          "2026: Verkehrssicherheit",
+          1179
+        ],
+        [
           "         ",
           null
         ],
@@ -406,6 +538,10 @@
         [
           "2023: Öffentliche Sicherheit",
           972
+        ],
+        [
+          "2026: Öffentliche Sicherheit",
+          1095
         ],
         [
           "          ",
@@ -420,6 +556,10 @@
           995
         ],
         [
+          "2026: Gebäude\u002FStrassenbild",
+          1192
+        ],
+        [
           "           ",
           null
         ],
@@ -430,6 +570,10 @@
         [
           "2023: Quartierleben",
           954
+        ],
+        [
+          "2026: Quartierleben",
+          1161
         ],
         [
           "            ",
@@ -444,6 +588,10 @@
           983
         ],
         [
+          "2026: Luftqualität",
+          1142
+        ],
+        [
           "             ",
           null
         ],
@@ -454,6 +602,10 @@
         [
           "2023: Zusammensetz. Bev.",
           981
+        ],
+        [
+          "2026: Zusammensetz. Bev.",
+          1056
         ],
         [
           "              ",
@@ -468,12 +620,20 @@
           885
         ],
         [
+          "2026: Lärmsituation",
+          1069
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           784
+        ],
+        [
+          "2026: Sportanlagen",
+          939
         ],
         [
           "                ",
@@ -488,6 +648,10 @@
           622
         ],
         [
+          "2026: Schulen, Bildung",
+          650
+        ],
+        [
           "                 ",
           null
         ],
@@ -496,19 +660,11 @@
           796
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          939
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          689
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          693
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -518,6 +674,10 @@
         [
           "2023: Senioreneinrichtungen",
           653
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          688
         ],
         [
           "                    ",
@@ -532,6 +692,10 @@
           626
         ],
         [
+          "2026: Wohnungsangebot",
+          765
+        ],
+        [
           "                     ",
           null
         ],
@@ -542,6 +706,10 @@
         [
           "2023: Jugendeinrichtungen",
           568
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          629
         ],
         [
           "                      ",
@@ -556,6 +724,10 @@
           418
         ],
         [
+          "2026: Kinderbetreuung",
+          479
+        ],
+        [
           "                       ",
           null
         ],
@@ -566,6 +738,26 @@
         [
           "2023: Behinderteneinrichtungen",
           501
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          518
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          500
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          305
         ]
       ],
       "pointStart": 0,
@@ -586,6 +778,10 @@
           73
         ],
         [
+          "2026: ÖV-Angebot",
+          80
+        ],
+        [
           " ",
           null
         ],
@@ -596,6 +792,10 @@
         [
           "2023: Einkaufsmögl. am Wohnort",
           121
+        ],
+        [
+          "2026: Einkaufsmögl. am Wohnort",
+          154
         ],
         [
           "  ",
@@ -610,6 +810,10 @@
           137
         ],
         [
+          "2026: Einkaufsmögl. im Kanton",
+          127
+        ],
+        [
           "   ",
           null
         ],
@@ -620,6 +824,10 @@
         [
           "2023: Abfallbeseitigung",
           163
+        ],
+        [
+          "2026: Abfallbeseitigung",
+          186
         ],
         [
           "    ",
@@ -634,6 +842,10 @@
           122
         ],
         [
+          "2026: Gesundheitsversorgung",
+          157
+        ],
+        [
           "     ",
           null
         ],
@@ -644,6 +856,10 @@
         [
           "2023: Parks, Grünanlagen",
           191
+        ],
+        [
+          "2026: Parks, Grünanlagen",
+          222
         ],
         [
           "      ",
@@ -658,6 +874,10 @@
           287
         ],
         [
+          "2026: Sauberkeit",
+          276
+        ],
+        [
           "       ",
           null
         ],
@@ -668,6 +888,10 @@
         [
           "2023: Kulturangebot",
           165
+        ],
+        [
+          "2026: Kulturangebot",
+          184
         ],
         [
           "        ",
@@ -682,6 +906,10 @@
           313
         ],
         [
+          "2026: Verkehrssicherheit",
+          400
+        ],
+        [
           "         ",
           null
         ],
@@ -692,6 +920,10 @@
         [
           "2023: Öffentliche Sicherheit",
           310
+        ],
+        [
+          "2026: Öffentliche Sicherheit",
+          354
         ],
         [
           "          ",
@@ -706,6 +938,10 @@
           275
         ],
         [
+          "2026: Gebäude\u002FStrassenbild",
+          282
+        ],
+        [
           "           ",
           null
         ],
@@ -716,6 +952,10 @@
         [
           "2023: Quartierleben",
           241
+        ],
+        [
+          "2026: Quartierleben",
+          232
         ],
         [
           "            ",
@@ -730,6 +970,10 @@
           322
         ],
         [
+          "2026: Luftqualität",
+          361
+        ],
+        [
           "             ",
           null
         ],
@@ -740,6 +984,10 @@
         [
           "2023: Zusammensetz. Bev.",
           212
+        ],
+        [
+          "2026: Zusammensetz. Bev.",
+          177
         ],
         [
           "              ",
@@ -754,12 +1002,20 @@
           390
         ],
         [
+          "2026: Lärmsituation",
+          413
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           241
+        ],
+        [
+          "2026: Sportanlagen",
+          272
         ],
         [
           "                ",
@@ -774,6 +1030,10 @@
           115
         ],
         [
+          "2026: Schulen, Bildung",
+          95
+        ],
+        [
           "                 ",
           null
         ],
@@ -782,19 +1042,11 @@
           235
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          184
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          255
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          246
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -804,6 +1056,10 @@
         [
           "2023: Senioreneinrichtungen",
           138
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          152
         ],
         [
           "                    ",
@@ -818,6 +1074,10 @@
           558
         ],
         [
+          "2026: Wohnungsangebot",
+          617
+        ],
+        [
           "                     ",
           null
         ],
@@ -828,6 +1088,10 @@
         [
           "2023: Jugendeinrichtungen",
           197
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          234
         ],
         [
           "                      ",
@@ -842,6 +1106,10 @@
           161
         ],
         [
+          "2026: Kinderbetreuung",
+          121
+        ],
+        [
           "                       ",
           null
         ],
@@ -852,6 +1120,26 @@
         [
           "2023: Behinderteneinrichtungen",
           155
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          130
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          188
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          157
         ]
       ],
       "pointStart": 0,
@@ -872,6 +1160,10 @@
           29
         ],
         [
+          "2026: ÖV-Angebot",
+          16
+        ],
+        [
           " ",
           null
         ],
@@ -884,6 +1176,10 @@
           31
         ],
         [
+          "2026: Einkaufsmögl. am Wohnort",
+          18
+        ],
+        [
           "  ",
           null
         ],
@@ -893,6 +1189,10 @@
         ],
         [
           "2023: Einkaufsmögl. im Kanton",
+          15
+        ],
+        [
+          "2026: Einkaufsmögl. im Kanton",
           15
         ],
         [
@@ -908,6 +1208,10 @@
           53
         ],
         [
+          "2026: Abfallbeseitigung",
+          40
+        ],
+        [
           "    ",
           null
         ],
@@ -918,6 +1222,10 @@
         [
           "2023: Gesundheitsversorgung",
           27
+        ],
+        [
+          "2026: Gesundheitsversorgung",
+          28
         ],
         [
           "     ",
@@ -932,6 +1240,10 @@
           45
         ],
         [
+          "2026: Parks, Grünanlagen",
+          49
+        ],
+        [
           "      ",
           null
         ],
@@ -942,6 +1254,10 @@
         [
           "2023: Sauberkeit",
           91
+        ],
+        [
+          "2026: Sauberkeit",
+          79
         ],
         [
           "       ",
@@ -956,6 +1272,10 @@
           15
         ],
         [
+          "2026: Kulturangebot",
+          18
+        ],
+        [
           "        ",
           null
         ],
@@ -966,6 +1286,10 @@
         [
           "2023: Verkehrssicherheit",
           90
+        ],
+        [
+          "2026: Verkehrssicherheit",
+          83
         ],
         [
           "         ",
@@ -980,6 +1304,10 @@
           106
         ],
         [
+          "2026: Öffentliche Sicherheit",
+          105
+        ],
+        [
           "          ",
           null
         ],
@@ -990,6 +1318,10 @@
         [
           "2023: Gebäude\u002FStrassenbild",
           65
+        ],
+        [
+          "2026: Gebäude\u002FStrassenbild",
+          38
         ],
         [
           "           ",
@@ -1004,6 +1336,10 @@
           30
         ],
         [
+          "2026: Quartierleben",
+          41
+        ],
+        [
           "            ",
           null
         ],
@@ -1014,6 +1350,10 @@
         [
           "2023: Luftqualität",
           79
+        ],
+        [
+          "2026: Luftqualität",
+          62
         ],
         [
           "             ",
@@ -1028,6 +1368,10 @@
           51
         ],
         [
+          "2026: Zusammensetz. Bev.",
+          40
+        ],
+        [
           "              ",
           null
         ],
@@ -1040,12 +1384,20 @@
           162
         ],
         [
+          "2026: Lärmsituation",
+          176
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           45
+        ],
+        [
+          "2026: Sportanlagen",
+          40
         ],
         [
           "                ",
@@ -1060,6 +1412,10 @@
           41
         ],
         [
+          "2026: Schulen, Bildung",
+          17
+        ],
+        [
           "                 ",
           null
         ],
@@ -1068,19 +1424,11 @@
           25
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          40
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          77
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          68
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -1090,6 +1438,10 @@
         [
           "2023: Senioreneinrichtungen",
           24
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          17
         ],
         [
           "                    ",
@@ -1104,6 +1456,10 @@
           162
         ],
         [
+          "2026: Wohnungsangebot",
+          215
+        ],
+        [
           "                     ",
           null
         ],
@@ -1114,6 +1470,10 @@
         [
           "2023: Jugendeinrichtungen",
           40
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          28
         ],
         [
           "                      ",
@@ -1128,6 +1488,10 @@
           43
         ],
         [
+          "2026: Kinderbetreuung",
+          22
+        ],
+        [
           "                       ",
           null
         ],
@@ -1138,6 +1502,26 @@
         [
           "2023: Behinderteneinrichtungen",
           25
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          27
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          48
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          41
         ]
       ],
       "pointStart": 0,
@@ -1158,6 +1542,10 @@
           16
         ],
         [
+          "2026: ÖV-Angebot",
+          19
+        ],
+        [
           " ",
           null
         ],
@@ -1168,6 +1556,10 @@
         [
           "2023: Einkaufsmögl. am Wohnort",
           7
+        ],
+        [
+          "2026: Einkaufsmögl. am Wohnort",
+          10
         ],
         [
           "  ",
@@ -1182,6 +1574,10 @@
           36
         ],
         [
+          "2026: Einkaufsmögl. im Kanton",
+          22
+        ],
+        [
           "   ",
           null
         ],
@@ -1192,6 +1588,10 @@
         [
           "2023: Abfallbeseitigung",
           14
+        ],
+        [
+          "2026: Abfallbeseitigung",
+          26
         ],
         [
           "    ",
@@ -1206,6 +1606,10 @@
           86
         ],
         [
+          "2026: Gesundheitsversorgung",
+          103
+        ],
+        [
           "     ",
           null
         ],
@@ -1216,6 +1620,10 @@
         [
           "2023: Parks, Grünanlagen",
           15
+        ],
+        [
+          "2026: Parks, Grünanlagen",
+          33
         ],
         [
           "      ",
@@ -1230,6 +1638,10 @@
           7
         ],
         [
+          "2026: Sauberkeit",
+          11
+        ],
+        [
           "       ",
           null
         ],
@@ -1240,6 +1652,10 @@
         [
           "2023: Kulturangebot",
           191
+        ],
+        [
+          "2026: Kulturangebot",
+          250
         ],
         [
           "        ",
@@ -1254,6 +1670,10 @@
           36
         ],
         [
+          "2026: Verkehrssicherheit",
+          23
+        ],
+        [
           "         ",
           null
         ],
@@ -1264,6 +1684,10 @@
         [
           "2023: Öffentliche Sicherheit",
           35
+        ],
+        [
+          "2026: Öffentliche Sicherheit",
+          51
         ],
         [
           "          ",
@@ -1278,6 +1702,10 @@
           125
         ],
         [
+          "2026: Gebäude\u002FStrassenbild",
+          149
+        ],
+        [
           "           ",
           null
         ],
@@ -1288,6 +1716,10 @@
         [
           "2023: Quartierleben",
           233
+        ],
+        [
+          "2026: Quartierleben",
+          237
         ],
         [
           "            ",
@@ -1302,6 +1734,10 @@
           120
         ],
         [
+          "2026: Luftqualität",
+          123
+        ],
+        [
           "             ",
           null
         ],
@@ -1312,6 +1748,10 @@
         [
           "2023: Zusammensetz. Bev.",
           268
+        ],
+        [
+          "2026: Zusammensetz. Bev.",
+          432
         ],
         [
           "              ",
@@ -1326,12 +1766,20 @@
           24
         ],
         [
+          "2026: Lärmsituation",
+          23
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           390
+        ],
+        [
+          "2026: Sportanlagen",
+          420
         ],
         [
           "                ",
@@ -1346,6 +1794,10 @@
           534
         ],
         [
+          "2026: Schulen, Bildung",
+          666
+        ],
+        [
           "                 ",
           null
         ],
@@ -1354,19 +1806,11 @@
           456
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          632
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          540
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          553
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -1376,6 +1820,10 @@
         [
           "2023: Senioreneinrichtungen",
           750
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          958
         ],
         [
           "                    ",
@@ -1390,6 +1838,10 @@
           243
         ],
         [
+          "2026: Wohnungsangebot",
+          280
+        ],
+        [
           "                     ",
           null
         ],
@@ -1400,6 +1852,10 @@
         [
           "2023: Jugendeinrichtungen",
           834
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          978
         ],
         [
           "                      ",
@@ -1414,6 +1870,10 @@
           784
         ],
         [
+          "2026: Kinderbetreuung",
+          865
+        ],
+        [
           "                       ",
           null
         ],
@@ -1424,6 +1884,26 @@
         [
           "2023: Behinderteneinrichtungen",
           960
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          1186
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          1136
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          1245
         ]
       ],
       "pointStart": 0,
@@ -1444,6 +1924,10 @@
           29
         ],
         [
+          "2026: ÖV-Angebot",
+          25
+        ],
+        [
           " ",
           null
         ],
@@ -1454,6 +1938,10 @@
         [
           "2023: Einkaufsmögl. am Wohnort",
           28
+        ],
+        [
+          "2026: Einkaufsmögl. am Wohnort",
+          16
         ],
         [
           "  ",
@@ -1468,6 +1956,10 @@
           28
         ],
         [
+          "2026: Einkaufsmögl. im Kanton",
+          23
+        ],
+        [
           "   ",
           null
         ],
@@ -1478,6 +1970,10 @@
         [
           "2023: Abfallbeseitigung",
           35
+        ],
+        [
+          "2026: Abfallbeseitigung",
+          31
         ],
         [
           "    ",
@@ -1492,6 +1988,10 @@
           43
         ],
         [
+          "2026: Gesundheitsversorgung",
+          25
+        ],
+        [
           "     ",
           null
         ],
@@ -1502,6 +2002,10 @@
         [
           "2023: Parks, Grünanlagen",
           32
+        ],
+        [
+          "2026: Parks, Grünanlagen",
+          26
         ],
         [
           "      ",
@@ -1516,6 +2020,10 @@
           39
         ],
         [
+          "2026: Sauberkeit",
+          33
+        ],
+        [
           "       ",
           null
         ],
@@ -1526,6 +2034,10 @@
         [
           "2023: Kulturangebot",
           47
+        ],
+        [
+          "2026: Kulturangebot",
+          37
         ],
         [
           "        ",
@@ -1540,6 +2052,10 @@
           44
         ],
         [
+          "2026: Verkehrssicherheit",
+          26
+        ],
+        [
           "         ",
           null
         ],
@@ -1550,6 +2066,10 @@
         [
           "2023: Öffentliche Sicherheit",
           38
+        ],
+        [
+          "2026: Öffentliche Sicherheit",
+          27
         ],
         [
           "          ",
@@ -1564,6 +2084,10 @@
           44
         ],
         [
+          "2026: Gebäude\u002FStrassenbild",
+          26
+        ],
+        [
           "           ",
           null
         ],
@@ -1574,6 +2098,10 @@
         [
           "2023: Quartierleben",
           37
+        ],
+        [
+          "2026: Quartierleben",
+          29
         ],
         [
           "            ",
@@ -1588,6 +2116,10 @@
           36
         ],
         [
+          "2026: Luftqualität",
+          41
+        ],
+        [
           "             ",
           null
         ],
@@ -1598,6 +2130,10 @@
         [
           "2023: Zusammensetz. Bev.",
           39
+        ],
+        [
+          "2026: Zusammensetz. Bev.",
+          33
         ],
         [
           "              ",
@@ -1612,12 +2148,20 @@
           41
         ],
         [
+          "2026: Lärmsituation",
+          36
+        ],
+        [
           "               ",
           null
         ],
         [
           "2023: Sportanlagen",
           46
+        ],
+        [
+          "2026: Sportanlagen",
+          33
         ],
         [
           "                ",
@@ -1632,6 +2176,10 @@
           39
         ],
         [
+          "2026: Schulen, Bildung",
+          30
+        ],
+        [
           "                 ",
           null
         ],
@@ -1640,19 +2188,11 @@
           45
         ],
         [
+          "2026: Barrierefreiheit öffentlicher Raum",
+          41
+        ],
+        [
           "                  ",
-          null
-        ],
-        [
-          "2019: Arbeitsplatzangebot",
-          88
-        ],
-        [
-          "2023: Arbeitsplätzangebot",
-          48
-        ],
-        [
-          "                   ",
           null
         ],
         [
@@ -1662,6 +2202,10 @@
         [
           "2023: Senioreneinrichtungen",
           52
+        ],
+        [
+          "2026: Senioreneinrichtungen",
+          33
         ],
         [
           "                    ",
@@ -1676,6 +2220,10 @@
           46
         ],
         [
+          "2026: Wohnungsangebot",
+          27
+        ],
+        [
           "                     ",
           null
         ],
@@ -1686,6 +2234,10 @@
         [
           "2023: Jugendeinrichtungen",
           55
+        ],
+        [
+          "2026: Jugendeinrichtungen",
+          43
         ],
         [
           "                      ",
@@ -1700,6 +2252,10 @@
           29
         ],
         [
+          "2026: Kinderbetreuung",
+          37
+        ],
+        [
           "                       ",
           null
         ],
@@ -1710,6 +2266,26 @@
         [
           "2023: Behinderteneinrichtungen",
           51
+        ],
+        [
+          "2026: Behinderteneinrichtungen",
+          35
+        ],
+        [
+          "                        ",
+          null
+        ],
+        [
+          "2026: Angebot für Migranten",
+          48
+        ],
+        [
+          "                         ",
+          null
+        ],
+        [
+          "2026: Angebot für LGBTIQ+-Personen",
+          29
         ]
       ],
       "pointStart": 0,
@@ -1762,7 +2338,7 @@
       "x": -190
     },
     "min": 0,
-    "max": 34
+    "max": 46
   },
   "chart": {
     "events": {
@@ -1774,7 +2350,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -1789,21 +2373,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function() {
@@ -1823,7 +2493,7 @@
     "borderColor": "#ffffff",
     "backgroundColor": "#ffffff",
     "width": null,
-    "height": 713,
+    "height": 733,
     "spacing": [
       10,
       10,
@@ -1847,7 +2517,7 @@
       "color": "#000000"
     },
     "align": "left",
-    "text": "Zufriedenheit mit verschiedenen Aspekten am Wohnort, Teil 1"
+    "text": "Zufriedenheit mit verschiedenen Aspekten am Wohnort, Teil 1"
   },
   "subtitle": {
     "style": {
@@ -1855,7 +2525,7 @@
       "color": "#000000"
     },
     "align": "left",
-    "text": "«Wie zufrieden sind Sie mit den folgenden Aspekten an Ihrem Wohnort?», Basel-Stadt, 2023"
+    "text": "«Wie zufrieden sind Sie mit den folgenden Aspekten an Ihrem Wohnort?», Basel-Stadt"
   },
   "navigation": {
     "menuItemStyle": {
