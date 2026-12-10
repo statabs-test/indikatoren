@@ -8,20 +8,20 @@
 2023: Foodwaste vermeiden	1327	383	344
 2026: Foodwaste vermeiden	1451	597	279
 ...			
-2023: Lokale/sais. Produkte	1074	635	344
-2026: Lokale/sais. Produkte	1099	949	279
-....			
 2023: Autonutzung reduzieren	1055	654	344
 2026: Autonutzung reduzieren	1168	880	279
+....			
+2023: Lokale/sais. Produkte	1074	635	344
+2026: Lokale/sais. Produkte	1099	949	279
 .....			
-2023: Wenig heizen	1009	701	344
-2026: Wenig heizen	856	1192	279
-......			
 2023: Allg. Konsum reduzieren	990	720	344
 2026: Allg. Konsum reduzieren	1052	996	279
-.......			
+......			
 2023: Wenig Fleisch	987	723	344
 2026: Wenig Fleisch	930	1118	279
+.......			
+2023: Wenig heizen	1009	701	344
+2026: Wenig heizen	856	1192	279
 ........			
 2023: Flugreisen reduzieren	885	825	344
 2026: Flugreisen reduzieren	885	1162	279
@@ -34,4 +34,5 @@
 ...........			
 2023: Nichts	42	1668	344
 2026: Nichts	37	2011	279
+
 
