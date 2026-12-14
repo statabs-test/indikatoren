@@ -9898,7 +9898,7 @@
 		"parentId": null,
 		"children": [],
 		"title": "Ambulante Wohnbegleitung",
-		"subtitle": "Anzahl Kostenübernahmegarantien, Basel-Stadt",
+		"subtitle": "Anzahl Kostenübernahmegarantien, Basel-Stadt und Basel-Landschaft",
 		"lesehilfe": "Per Ende 2025 gab es in Basel-Stadt für die ambulante Wohnbegleitung 659 Kostenübernahmegarantien.<br><h3 class='font-bold mt-20'>Zielwert/Entwicklungsrichtung</h3>Zunahme der Anzahl Kostenübernahmegarantien (Grundlage: Gesetz über die Behindertenhilfe (BHG)).",
 		"erlaeuterungen": "Bestand per Jahresende. Die Bedarfsplanung erfolgt gemeinsam mit dem Kanton Basel-Landschaft, deshalb sind diese Zahlen ebenfalls abgebildet. Die Leistungen der Behindertenhilfe werden über Kantonsbeiträge und Kostenbeteiligungen der Personen mit Behinderung finanziert. Sind die Anspruchsberechtigten finanziell nicht in der Lage, für die anteiligen Kosten aufzukommen, werden diese über Ergänzungsleistungen zur Invalidenversicherung finanziert. Die Aufteilung der Kosten erfolgt mittels einer Kostenübernahmegarantie.",
 		"quellenangabe": [
@@ -84643,7 +84643,7 @@
 		"children": [],
 		"title": "Anteil erneuerbarer Energie am Bruttoenergieverbrauch",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "2022 beträgt der Anteil erneuerbarer Energie am gesamten Bruttoenergieverbrauch 43,9%.<br><h3 class='font-bold mt-20'>Zielwert/Entwicklungsrichtung</h3>85% bis 2037 (Grundlage: Bericht PD an RR vom 16.11.2022 (Schlüsselindikatoren)).",
+		"lesehilfe": "2024 beträgt der Anteil erneuerbarer Energie am gesamten Bruttoenergieverbrauch 47,0%.<br><h3 class='font-bold mt-20'>Zielwert/Entwicklungsrichtung</h3>85% bis 2037 (Grundlage: Bericht PD an RR vom 16.11.2022 (Schlüsselindikatoren)).",
 		"erlaeuterungen": "Folgende Energieträger werden als erneuerbar berücksichtigt: Wasserkraft, Holz, Umweltwärme, thermische und fotovoltaische Sonnenenergie, Klärschlamm, Biogas, erneuerbare Elektrizität (in Basel-Stadt stammen 100% des importierten Strommixes aus erneuerbaren Quellen) und Kehricht (zu 50% als erneuerbar taxiert).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Energiestatistik"

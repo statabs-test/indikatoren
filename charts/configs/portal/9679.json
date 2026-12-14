@@ -114,7 +114,7 @@
         ]
       ],
       "pointStart": 1998,
-      "name": "Geglätteter Verlauf"
+      "name": "Basel-Stadt geglättet"
     },
     {
       "color": "#999999",
@@ -237,7 +237,7 @@
         ]
       ],
       "pointStart": 1998,
-      "name": "Nicht-geglätteter Verlauf"
+      "name": "Basel-Stadt"
     },
     {
       "index": 1,
