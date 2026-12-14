@@ -10393,7 +10393,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Leerwohnungsquote",
 		"subtitle": "Wohnviertel Gundeldingen",
-		"lesehilfe": "Die Leerwohnungsquote im Wohnviertel Gundeldingen liegt 2026 bei 0,7%, diejenige für den Kanton Basel-Stadt bei 0,8%.",
+		"lesehilfe": "Die Leerwohnungsquote im Wohnviertel Gundeldingen liegt 2026 bei 0,7%, diejenige im Kanton Basel-Stadt bei 0,8%.",
 		"erlaeuterungen": "Eine Wohnung gilt als leerstehend, wenn sie am Stichtag 1. Juni bezogen werden könnte und zur Dauermiete von mindestens drei Monaten oder zum Kauf angeboten wird.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Gebäude- und Wohnungsstatistik"

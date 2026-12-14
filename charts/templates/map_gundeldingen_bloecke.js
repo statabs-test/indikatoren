@@ -98,7 +98,7 @@
                 name: "Outline",
                 enableMouseTracking: false,
                 color: '#ededed',
-                borderWidth: 1,
+                borderWidth: 1, 
                 borderColor: '#fbfbfb',
                 "animation": true,
                 "mapData": geojson_gundeldingen_bloecke,

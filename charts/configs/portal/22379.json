@@ -69014,7 +69014,7 @@
           }
         ]
       },
-      "borderColor": "#fbfbfb",
+      "borderColor": "#ababab",
       "joinBy": [
         "GeoID",
         "GeoID"
@@ -69027,12 +69027,12 @@
         "hover": {
           "enabled": true,
           "borderColor": "#ababab",
-          "brightness": 0.1
+          "brightness": 0.05
         }
       },
       "tooltip": {
         "pointFormatter": function () {
-						return this.properties.GeoName + ': <b>' + Highcharts.numberFormat((this.value*100), 2) + '  </b><br/>';
+						return this.properties.GeoName + ': <b>' + Highcharts.numberFormat((this.value * 100), 2) + '  </b><br/>';
 					},
         "useHTML": true
       },
@@ -69582,44 +69582,32 @@
     "dataClasses": [
       {
         "from": 0,
-        "to": 1.49999999999,
-        "color": "#490200",
-        "name": "\u003Cspan style='color: rgba(0,0,0,0)'\u003E0,\u003C\u002Fspan\u003E0 &ndash; 1,49"
-      },
-      {
-        "from": 1.5,
         "to": 2.999999999,
-        "color": "#9b0200",
-        "name": "1,5 &ndash; 2,99"
+        "color": "#ffffcc",
+        "name": "0 &ndash; 2,99"
       },
       {
         "from": 3,
-        "to": 4.4999999999,
-        "color": "#f20003",
-        "name": "3,0 &ndash; 4,49"
+        "to": 4.999999999,
+        "color": "#d9f0a3",
+        "name": "3,0 &ndash; 4,99"
       },
       {
-        "from": 4.5,
-        "to": 5.999999999,
-        "color": "#fe4400",
-        "name": "4,5 &ndash; 5,99"
+        "from": 5,
+        "to": 6.999999999,
+        "color": "#addd8e",
+        "name": "5 &ndash; 6,99"
       },
       {
-        "from": 6,
-        "to": 7.4999999999,
-        "color": "#ff7f00",
-        "name": "6,0 &ndash; 7,49"
-      },
-      {
-        "from": 7.5,
+        "from": 7,
         "to": 8.999999999,
-        "color": "#ffca01",
-        "name": "7,5 &ndash; 8,99"
+        "color": "#78c679",
+        "name": "7,0 &ndash; 8,99"
       },
       {
         "from": 9,
         "to": 100,
-        "color": "#fffd03",
+        "color": "#31a354",
         "name": "\u003Cspan style='color: rgba(0,0,0,0)'\u003E0.0 \u003C\u002Fspan\u003E≥ 9,00"
       }
     ]
@@ -69659,9 +69647,9 @@
 					return '<span style="color:' + this.color + ';">\u25CF </span><span>' + this.series.name + '</span>';
 				}
 				else {*/
-					//Wohnviertel
-					return '<span style="color:' + this.color + ';">\u25CF</span><span style="font-size: 0.85em;"> ' + this.series.name + '</span><br/>Block ' +
-						this.point.properties.GeoName + ': <b>' + Highcharts.numberFormat((this.point.value), 2) + ' m<sup>2</sup></b><br/>';
+				//Wohnviertel
+				return '<span style="color:' + this.color + ';">\u25CF</span><span style="font-size: 0.85em;"> ' + this.series.name + '</span><br/>Block ' +
+					this.point.properties.GeoName + ': <b>' + Highcharts.numberFormat((this.point.value), 2) + ' m<sup>2</sup></b><br/>';
 				//}
 			},
     "useHTML": true

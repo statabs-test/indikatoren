@@ -15226,10 +15226,10 @@
 	},
 	"22379": {
 		"metadata": "603de4c70d076dadd9fbe1f356110729e1cc1b35",
-		"chartConfig": "6df3b93812833b05ea3f67d0128e574cc5617a5f",
+		"chartConfig": "3f373f7a0feda2f694e53d916064087a0380862b",
 		"data": "acb60ce8123df42c3418ec7875eff3908fe3bc80",
 		"configs/portal": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-		"template": "a44674377c6b558d96b2fa379e664f43dc7fc442"
+		"template": "6deebc3ead61e951b0b2a431a23faa6da51bb0b8"
 	},
 	"22380": {
 		"metadata": "a7652e10cf54393afd9c35de5157b26f3fe43dcb",
@@ -15519,7 +15519,7 @@
 		"template": "98e3be20e9ee824b91e8999726cd233a4b48ea38"
 	},
 	"22587": {
-		"metadata": "b8b13385815717009834bf9f8c1b13bbbfc244eb",
+		"metadata": "88c052793d69d3dac4d3f8edc4f955b579373ef5",
 		"chartConfig": "5be71bb1a17569b85e96fc50a4a73de42d48e9a7",
 		"data": "431b1845ee0bbd13f41d3132303872482a184089",
 		"configs/portal": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
