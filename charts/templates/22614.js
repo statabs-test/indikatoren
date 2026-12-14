@@ -1,13 +1,15 @@
 (function () {
     return {
         chart: {
-            inverted: true,
-            height:700,
+    inverted: true,
+    height: 1000,
+    spacing: [10, 10, 10, 10]
         },
         plotOptions: {
             column: {
-                groupPadding: 0,
-                pointPadding: 0
+        groupPadding: 0.05,
+        pointPadding: 0.02,
+        borderWidth: 0
             }
         },
         yAxis: {
@@ -16,6 +18,9 @@
         xAxis: {
             type: "category",
             labels: {
+                enabled: true,
+        step: 1,
+         reserveSpace: true,
                 formatter: function () {
                     //add sum of observations of visible series to the axis label
                     var allVisibleSeries = this.chart.series.filter(function (val, i, arr) {
