@@ -1,46 +1,31 @@
-﻿Kategorie	Sehr zufrieden	Eher zufrieden	Eher unzufrieden	Ganz unzufrieden	Weiss nicht	Keine Angabe
-2019: Luftqualität	542	930	359	84	69	74
-2023: Luftqualität	475	983	322	79	120	36
-2026: Luftqualität	559	1142	361	62	123	41
-.............						
-2019: Zusammensetz. Bev.	435	1008	188	49	227	75
-2023: Zusammensetz. Bev.	377	981	212	51	268	39
-2026: Zusammensetz. Bev.	401	1056	177	40	432	33
-..............						
-2019: Lärmsituation	570	831	399	152	13	82
-2023: Lärmsituation	512	885	390	162	24	41
-2026: Lärmsituation	568	1069	413	176	23	36
-...............						
-2023: Sportanlagen	447	784	241	45	390	46
-2026: Sportanlagen	518	939	272	40	420	33
-................						
-2019: Schulen, Bildung	505	569	106	24	539	78
-2023: Schulen, Bildung	478	622	115	41	534	39
-2026: Schulen, Bildung	613	650	95	17	666	30
-.................						
-2023: Barrierefreiheit öffentlicher Raum	346	796	235	25	456	45
-2026: Barrierefreiheit öffentlicher Raum	366	939	184	40	632	41
-..................						
-2019: Senioreneinrichtungen	320	634	114	19	797	74
-2023: Senioreneinrichtungen	302	653	138	24	750	52
-2026: Senioreneinrichtungen	325	688	152	17	958	33
-....................						
-2019: Wohnungsangebot	339	685	440	145	280	81
-2023: Wohnungsangebot	289	626	558	162	243	46
-2026: Wohnungsangebot	277	765	617	215	280	27
-.....................						
-2019: Jugendeinrichtungen	227	542	186	34	816	77
-2023: Jugendeinrichtungen	204	568	197	40	834	55
-2026: Jugendeinrichtungen	237	629	234	28	978	43
-......................						
-2019: Kinderbetreuung	319	365	140	36	777	76
-2023: Kinderbetreuung	273	418	161	43	784	29
-2026: Kinderbetreuung	409	479	121	22	865	37
-.......................						
-2019: Behinderteneinrichtungen	257	493	137	28	921	78
-2023: Behinderteneinrichtungen	213	501	155	25	960	51
-2026: Behinderteneinrichtungen	242	518	130	27	1186	35
-........................						
-2026: Angebot für Migranten	197	500	188	48	1136	48
-.........................						
-2026: LGBTIQ+-Angebote	155	305	157	41	1245	29
+﻿Kategorie	Besser geworden	Unverändert geblieben 	Schlechter geworden	Weiss nicht	Keine Angabe
+2011: Öffentlicher Verkehr	738.77482	676.71097	76.92271	22.63777	0.95373
+2015: Öffentlicher Verkehr	685.30211	654.4475	129.72206	36.52833	0
+2019: Öffentlicher Verkehr	793.76851	904.66609	178.03526	187.15247	44.37767
+2023: Öffentlicher Verkehr	658.29024	769.40853	214.85511	250.28016	161.16596
+2026: Öffentlicher Verkehr	640.19696	960.23099	306.39373	262.99405	157.18427
+.					
+2011: Verhältnisse für Velofahrende	571.47493	612.7606	133.81648	193.36232	4.58567
+2015: Verhältnisse für Velofahrende	610.30186	540.23257	149.15256	205.71131	0.6017
+2019: Verhältnisse für Velofahrende	601.83714	611.02255	221.83488	499.18903	174.11641
+2023: Verhältnisse für Velofahrende	571.49707	505.96286	263.47354	504.99171	208.07483
+2026: Verhältnisse für Velofahrende	664.84401	583.54217	300.43464	553.79576	224.38342
+..					
+2011: Verhältnisse für Fussverkehr	369.27505	954.19569	166.67049	25.85877	0
+2015: Verhältnisse für Fussverkehr	442.42558	860.68927	175.56747	27.31768	0
+2019: Verhältnisse für Fussverkehr	341.37678	1087	366.67044	218.10706	94.97107
+2023: Verhältnisse für Fussverkehr	382.70921	970.27203	311.72928	206.76853	182.52095
+2026: Verhältnisse für Fussverkehr	406.96683	1122	388.65341	227.44779	182.29479
+...					
+2023: Verhältnisse für Menschen mit Behinderungen	350.41927	189.76933	113.26239	1186	214.72571
+2026: Verhältnisse für Menschen mit Behinderungen	433.03162	200.68856	123.68317	1368	201.1695
+....					
+2011: Verhältnisse für motorisierten Privatverkehr	210.51923	728.73059	356.08362	208.60513	12.06143
+2015: Verhältnisse für motorisierten Privatverkehr	162.17957	446.72252	595.39923	301.09698	0.6017
+2019: Verhältnisse für motorisierten Privatverkehr	91.26349	413.55709	762.58211	680.31973	160.27758
+2023: Verhältnisse für motorisierten Privatverkehr	104.85736	329.69366	688.19343	725.80284	205.45272
+2026: Verhältnisse für motorisierten Privatverkehr	114.75008	316.13444	822.61663	861.47495	212.0239
+…..					
+2019: Parkplatzsituation	47.22286	176.57032	1234	523.14522	127.49086
+2023: Parkplatzsituation	39.66158	171.64277	1103	546.77333	192.96131
+2026: Parkplatzsituation	61.52633	191.69598	1228	652.79795	192.66431

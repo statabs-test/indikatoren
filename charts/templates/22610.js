@@ -1,29 +1,70 @@
 (function () {
-  return {
-    series: [
-      { "color": "#007a2f" }, // dunkelgrün
-      { "color": "#68ab2b" }, // grün
-      { "color": "#ffbb58" }, // orange
-      { "color": "#dc440e" }, // rot
-      { "color": "#C8C8C8" }, // grau
-      { "color": "#6F6F6F" }, // grau
-    ],
-    xAxis: {
-      type: "category"
-    },
-    yAxis: {
-      reversedStacks: false,
-    },
-    legend: {
-      reversed: false,
-      "layout": "horizontal",
-      "verticalAlign": "top",
-      "itemMarginBottom": 4,
-      "align": "left",
-      labelFormatter: function () {
-        return this.name.replace("/", " /<br/>");
+    return {
+        "chart": {
+            marginLeft: 300,
+            inverted: true,
+            height: 720,
+        },
+        plotOptions: {
+            series: {
+                pointPadding: 0.05,
+                groupPadding: 0.02,
+                borderWidth: 0,
+                shadow: false,
+                //pointWidth: 20,
+            }
+        },
+        "yAxis": {
+            tickInterval: 25,
+        },
+        "xAxis": {
+            "type": "category",
+            min: 0,
+            //max: 46,
+            "labels": {
+                align: "left",
+                x: -300,
+                "formatter": function () {
+                    //add sum of observations of visible series to the axis label
+                    var allVisibleSeries = this.chart.series.filter(function (val, i, arr) {
+                        return val.visible;
+                    });
+                    var indexOfCurrentValue = this.axis.names.indexOf(this.value);
+                    var sum = allVisibleSeries.reduce(function (accumulator, series, index, arr) {
+                        return accumulator + series.yData[indexOfCurrentValue];
+                    }, 0);
+                    //use N if all series are visible, otherwise use n
+                    var nString = (this.chart.series.length == allVisibleSeries.length) ? 'N=' : 'n=';
 
-      }
-    }
-  };
+                    var txt = this.value
+                        .replace("mögl.", "m.")
+                        .replace("im ", "")
+                        .replace("am ", "")
+                        .replace("in ", "")
+                        .replace("versorgung", "vers.");
+
+                    //check for value that contains only spaces
+                    sum = Math.round(sum);
+
+return (txt.replace(/\s/g, "") == "")
+    ? txt
+    : txt + ' (' + nString + sum + ')';
+                }
+            }
+        },
+        "series": [
+            { "color": "#246370", index: 5, legendIndex: 1 }, /*dunkelgrün*/
+            { "color": "#A8C3CA", index: 4, legendIndex: 2 }, /*hellgrün*/
+            { "color": "#FFBB58", index: 3, legendIndex: 3 }, /*hellrot*/
+            { "color": "#C8C8C8", index: 1, legendIndex: 5 },
+            { "color": "#6F6F6F", index: 0, legendIndex: 6 },
+        ],
+        "legend": {
+            "layout": "horizontal",
+            "verticalAlign": "top",
+            "align": "left",
+            padding: 0,
+            itemDistance: 5,
+        }
+    };
 }());
