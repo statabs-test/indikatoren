@@ -1,10 +1,11 @@
 (function () {
   return {
     series: [
-      { "color": "#007a2f" }, // dunkelgrün
-      { "color": "#68ab2b" }, // grün
-      { "color": "#ffbb58" }, // orange
-      { "color": "#dc440e" }, // rot
+      { "color": "#CD9C00" }, // dunkelgrün
+      { "color": "#FFDA80" }, // grün
+      { "color": "#A8C3CA" }, // orange
+      { "color": "#FFBB58" }, // rot
+      { "color": "#B00000" }, // rot
       { "color": "#C8C8C8" }, // grau
       { "color": "#6F6F6F" }, // grau
     ],
