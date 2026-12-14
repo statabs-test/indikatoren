@@ -23,7 +23,7 @@
             //max: 46,
             "labels": {
                 align: "left",
-                x: -300,
+                x: -290,
                 "formatter": function () {
                     //add sum of observations of visible series to the axis label
                     var allVisibleSeries = this.chart.series.filter(function (val, i, arr) {
