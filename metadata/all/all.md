@@ -2573,3 +2573,4 @@ id | visible | visibleInPortal | indikatorenset
 22624 | true | true | Bevölkerungsbefragung
 22625 | true | true | Bevölkerungsbefragung
 22628 | true | true | Bevölkerungsbefragung
+22629 | true | true | Bevölkerungsbefragung

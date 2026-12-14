@@ -9901,7 +9901,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Beurteilung des Wohnorts",
 		"subtitle": "«Wie gern wohnen Sie im Kanton Basel-Stadt?», Basel-Stadt",
-		"lesehilfe": "67,5% der 2023 befragten Personen wohnen sehr gern im Kanton Basel-Stadt und 26,1% eher gern. Insgesamt sind 93,6% mit ihrem gegenwärtigen Wohnort zufrieden.",
+		"lesehilfe": "68,9% der 2026 befragten Personen wohnen sehr gern im Kanton Basel-Stadt und 27,1% eher gern. Insgesamt sind 96,0% mit ihrem gegenwärtigen Wohnort zufrieden.",
 		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2019 in schriftlicher Form (Papier- bzw. Onlinefragebogen), zuvor telefonisch; Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2011, 2015 und 2019 wurden nachgewichtet, die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
@@ -9938,9 +9938,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Beurteilung der Mietkosten",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wie beurteilen Sie den Mietzins bzw. Hypothekarzins im Vergleich zu Ihrem Haushaltseinkommen?», Basel-Stadt",
+		"lesehilfe": "9,1% erachten ihre Mietkosten im Vergleich zu ihrem Einkommen als sehr hoch und 24,6% als eher hoch.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -9976,9 +9976,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Umzugsziele",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wo würden Sie bei einem allfälligen Umzug gern hinziehen?», Basel-Stadt, 2026",
+		"lesehilfe": "Von den Befragten mit Umzugswunsch können sich mit 27,3% am meisten vorstellen, bei einem Umzug im gleichen Quartier bzw. Dorf wohnen zu bleiben. Eine andere Gemeinde steht mit 22,0% an zweiter Stelle.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe.<br>Nur Personen mit Umzugswunsch. Mehrfachantworten möglich.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10159,7 +10159,7 @@ var indikatoren = [
 		"id": 22608
 	},
 	{
-		"template": "befragungen001",
+		"template": "befragungenGrundauswertung001",
 		"data-id": 22609,
 		"chart-id": 8456,
 		"filter": "",
@@ -10204,9 +10204,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Beurteilung der Entwicklung von Verkehrsaspekten",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Sind folgende Verkehrsaspekte in den letzten 5 Jahren besser geworden, schlechter geworden oder gleich geblieben?», Basel-Stadt",
+		"lesehilfe": "27,5% der Befragten finden, dass der ÖV in den letzten fünf Jahren besser geworden ist. 2011 lag dieser Anteil noch bei 48,7%.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2019 wurde nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10242,9 +10242,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Zufriedenheit mit Verkehrsaspekten",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wie zufrieden sind Sie mit folgenden Verkehrsaspekten?», Basel-Stadt",
+		"lesehilfe": "Mit dem öffentlichen Verkehr zeigen sich 2026 insgesamt 43,1% sehr und 40,6% eher zufrieden. Mit der Parkplatzsituation sind 4,8% sehr und 11,2% eher zufrieden.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2019 wurde nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10318,9 +10318,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Wirtschaftliche Situation",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wie denken Sie, wird Ihre wirtschaftliche Situation in einem Jahr sein?», Basel-Stadt",
+		"lesehilfe": "16,9% denken 2026, dass ihre wirtschaftliche Situation in einem Jahr schlechter sein wird und 16,2% dass sie eher besser sein wird. 50,6% erwarten keine Veränderung.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2019 wurde nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10349,14 +10349,14 @@ var indikatoren = [
 		"id": 22613
 	},
 	{
-		"template": "befragungen001",
+		"template": "befragungenGrundauswertung001",
 		"data-id": 22614,
 		"chart-id": 22614,
 		"filter": "",
 		"parentId": null,
 		"children": [],
-		"title": "XXXX Bildungsaspekte XXXX",
-		"subtitle": "",
+		"title": "Aussagen zur Bildung",
+		"subtitle": "«Wie stehen Sie zu folgenden Aussagen zur Bildung?», Basel-Stadt",
 		"lesehilfe": "<bitte Kommentar erfassen>",
 		"erlaeuterungen": "",
 		"quellenangabe": [
@@ -10367,13 +10367,13 @@ var indikatoren = [
 		"raeumlicheGliederung": [
 			"Kanton"
 		],
-		"description": "XXXX Bildungsaspekte XXXX",
+		"description": "Aussagen zur Bildung",
 		"thema": "50 Befragungen",
 		"unterthema": "Bevölkerungsbefragung",
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "6 Bildung",
+		"stufe1": "6 Bildung und Chancengleichheit",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
@@ -10411,7 +10411,7 @@ var indikatoren = [
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "7 Gesellschaftliches Zusammenleben",
+		"stufe1": "7 Integration",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
@@ -10449,7 +10449,7 @@ var indikatoren = [
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "8 Politik und staatliche Leistungen",
+		"stufe1": "8 Politik und Verwaltung",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
@@ -10471,7 +10471,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Beurteilung der kantonalen Steuern",
 		"subtitle": "«Finden Sie, dass die kantonalen Steuern und Gebühren erhöht, gesenkt oder beibehalten werden sollen?», Basel-Stadt",
-		"lesehilfe": "42,6% der Bevölkerung sprechen sich für eine Senkung der Steuern aus und 31,1% möchten diese auf dem aktuellen Niveau beibehalten.",
+		"lesehilfe": "40,5% der Bevölkerung sprechen sich für eine Senkung der Steuern aus und 37,4% möchten diese auf dem aktuellen Niveau beibehalten.",
 		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2019 in schriftlicher Form (Papier- bzw. Onlinefragebogen), zuvor telefonisch; Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2011, 2015 und 2019 wurden nachgewichtet, die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
@@ -10487,7 +10487,7 @@ var indikatoren = [
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "8 Politik und staatliche Leistungen",
+		"stufe1": "8 Politik und Verwaltung",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
@@ -10525,7 +10525,7 @@ var indikatoren = [
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "8 Politik und staatliche Leistungen",
+		"stufe1": "8 Politik und Verwaltung",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
@@ -10584,9 +10584,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Vertrauen in kantonale Datensicherheit",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Haben Sie Vertrauen in den Kanton Basel-Stadt beim Umgang mit Ihren Daten?», Basel-Stadt",
+		"lesehilfe": "2026 geben 57,3% an, Vertrauen in die kantonale Datensicherheit zu haben.10,6% haben kein Vertrauen. Gegenüber 2023 gibt es keine signifikanten Entwicklungen.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10653,7 +10653,7 @@ var indikatoren = [
 		"id": 22621
 	},
 	{
-		"template": "befragungen001",
+		"template": "befragungenGrundauswertung001",
 		"data-id": 22622,
 		"chart-id": 9739,
 		"filter": "",
@@ -10736,9 +10736,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Empfinden von Hitzetagen",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wie empfinden Sie die Hitzetage (Temperatur 30 Grad und mehr) in den Sommermonaten an Ihrem Wohnort?», Basel-Stadt",
+		"lesehilfe": "2026 geben 25,6% an, Hitzetage sehr unangenehm zu finden. 29,4% empfinden diese als eher unangenehm.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10774,9 +10774,9 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Beurteilung der Klimapolitik",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Tut der Regierungsrat des Kantons Basel-Stadt genug für den Klimaschutz?», Basel-Stadt",
+		"lesehilfe": "2026 finden rund 10% dass die Regierung zu viel für den Klimaschutz macht und knapp 30% finden, dass sie zu wenig macht. Rund ein Viertel erachtet die aktuellen Bemühungen als genau richtig.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10807,14 +10807,14 @@ var indikatoren = [
 	{
 		"template": "befragungen001",
 		"data-id": 22628,
-		"chart-id": 22628,
+		"chart-id": 5821,
 		"filter": "",
 		"parentId": null,
 		"children": [],
 		"title": "Attraktivität der Innenstadt",
-		"subtitle": "",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"subtitle": "«Wie bewerten Sie insgesamt die Basler Innenstadt?», Basel-Stadt",
+		"lesehilfe": "Auf einer 10er-Skala konnten die befragten Personen die Attraktivität der basler Innenstadt bewerten. 2026 gibt die Bevölkerung der der Innenstadt im Durchschnitt eine Note von 7,3. Sie ist somit höher bewertet als im Befragungsjahr 2023 mit 6,9.",
+		"erlaeuterungen": "Für die Berechnung der Durchschnittsnote bleiben befragte Personen, welche die Frage mit «Weiss nicht» oder gar nicht beantwortet haben, unberücksichtigt. <br>Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2019 in schriftlicher Form (Papier- bzw. Onlinefragebogen), zuvor telefonisch; seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2011, 2015 und 2019 wurden nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -10829,18 +10829,56 @@ var indikatoren = [
 		"kuerzel": "",
 		"kennzahlenset": "Bevölkerungsbefragung",
 		"kuerzelKunde": "2.1.01",
-		"stufe1": "12 Attraktivität der Innenstadt",
+		"stufe1": "2 Leben in Basel-Stadt",
 		"stufe2": "",
 		"stufe3": "",
 		"stufe4": "",
 		"stufe5": "",
-		"orderKey": "12_00_00_00_00_120",
+		"orderKey": "02_00_00_00_00_023",
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
 		"aktualisierungsdatum": "2026-12-10T10:41:50",
 		"id": 22628
+	},
+	{
+		"template": "befragungenGrundauswertung001",
+		"data-id": 22629,
+		"chart-id": 22629,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Aussagen zur Chancengleichheit",
+		"subtitle": "«Wie stehen Sie zu folgenden Aussagen zur Chancengleichheit?», Basel-Stadt",
+		"lesehilfe": "<bitte Kommentar erfassen>",
+		"erlaeuterungen": "",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Aussagen zur Chancengleichheit",
+		"thema": "50 Befragungen",
+		"unterthema": "Bevölkerungsbefragung",
+		"kuerzel": "",
+		"kennzahlenset": "Bevölkerungsbefragung",
+		"kuerzelKunde": "2.1.01",
+		"stufe1": "6 Bildung und Chancengleichheit",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "06_00_00_00_00_061",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-10T10:41:50",
+		"id": 22629
 	},
 	{
 		"template": "line001",
