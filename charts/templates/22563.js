@@ -8,7 +8,8 @@
     },
     "yAxis": {
       "labels": {
-        "format": "{value:,.0f}"
+        "format": "{value:,.0f} μg/m<sup>3</sup>",
+        useHTML: true
       }
     },
     xAxis: {
@@ -28,8 +29,9 @@
     },
     "tooltip": {
       useHTML: true,
+      outside: true,
       "shared": false,
-      "pointFormat": '<span style="color:{series.color}">\u25CF</span> {series.name}: <b>{point.y:,.1f}</b><br/>'
+      "pointFormat": '<span style="color:{series.color}">\u25CF</span> {series.name}: <b>{point.y:,.1f} μg/m<sup>3</sup></b><br/>'
     },
     "series": [
       {
