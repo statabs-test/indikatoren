@@ -66,7 +66,7 @@
     },
     "yAxis": {
       "labels": {
-        "format": "{value:,.f}",
+        "format": "{value:,.f}‰",
         "style": {
           "color": "#000000"
         }
