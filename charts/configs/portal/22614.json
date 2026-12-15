@@ -1,0 +1,942 @@
+{
+  "series": [
+    {
+      "color": "#246370",
+      "index": 0,
+      "legendIndex": 6,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          16.92465963
+        ],
+        [
+          "2015 (N=1506)",
+          9.87110352
+        ],
+        [
+          "2019 (N=2108)",
+          8.085698331
+        ],
+        [
+          "2023 (N=2054)",
+          6.186776017
+        ],
+        [
+          "2026 (N=2327)",
+          7.512150408
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          22.48453034
+        ],
+        [
+          "*2015 (N=1506)",
+          12.69301461
+        ],
+        [
+          "*2019 (N=2108)",
+          9.479087671
+        ],
+        [
+          "*2023 (N=2054)",
+          7.201261893
+        ],
+        [
+          "*2026 (N=2327)",
+          9.685109195
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          19.48331728
+        ],
+        [
+          "**2015 (N=1506)",
+          15.47419721
+        ],
+        [
+          "**2019 (N=2108)",
+          9.939093454
+        ],
+        [
+          "**2023 (N=2054)",
+          6.890075983
+        ],
+        [
+          "**2026 (N=2327)",
+          9.046559948
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          67.68479016
+        ],
+        [
+          "***2015 (N=1506)",
+          58.06742032
+        ],
+        [
+          "***2019 (N=2108)",
+          56.45353281
+        ],
+        [
+          "***2023 (N=2054)",
+          53.41178279
+        ],
+        [
+          "***2026 (N=2327)",
+          53.92556083
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Sehr einverstanden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#A8C3CA",
+      "index": 1,
+      "legendIndex": 5,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          31.02975264
+        ],
+        [
+          "2015 (N=1506)",
+          34.05339154
+        ],
+        [
+          "2019 (N=2108)",
+          28.36470459
+        ],
+        [
+          "2023 (N=2054)",
+          24.1422399
+        ],
+        [
+          "2026 (N=2327)",
+          28.27107649
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          32.96874077
+        ],
+        [
+          "*2015 (N=1506)",
+          41.43016202
+        ],
+        [
+          "*2019 (N=2108)",
+          29.69821034
+        ],
+        [
+          "*2023 (N=2054)",
+          24.59496045
+        ],
+        [
+          "*2026 (N=2327)",
+          28.94341697
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          24.310031
+        ],
+        [
+          "**2015 (N=1506)",
+          31.8625239
+        ],
+        [
+          "**2019 (N=2108)",
+          22.51067647
+        ],
+        [
+          "**2023 (N=2054)",
+          19.13415783
+        ],
+        [
+          "**2026 (N=2327)",
+          20.77024495
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          24.03798407
+        ],
+        [
+          "***2015 (N=1506)",
+          33.06785857
+        ],
+        [
+          "***2019 (N=2108)",
+          29.27393674
+        ],
+        [
+          "***2023 (N=2054)",
+          24.72124198
+        ],
+        [
+          "***2026 (N=2327)",
+          27.81348213
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher einverstanden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#FFBB58",
+      "index": 2,
+      "legendIndex": 4,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          25.47728166
+        ],
+        [
+          "2015 (N=1506)",
+          25.40658482
+        ],
+        [
+          "2019 (N=2108)",
+          14.05593935
+        ],
+        [
+          "2023 (N=2054)",
+          15.42719029
+        ],
+        [
+          "2026 (N=2327)",
+          13.63641856
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          22.66031794
+        ],
+        [
+          "*2015 (N=1506)",
+          21.25269721
+        ],
+        [
+          "*2019 (N=2108)",
+          12.08803025
+        ],
+        [
+          "*2023 (N=2054)",
+          13.86533002
+        ],
+        [
+          "*2026 (N=2327)",
+          12.66677272
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          29.0394591
+        ],
+        [
+          "**2015 (N=1506)",
+          30.63788313
+        ],
+        [
+          "**2019 (N=2108)",
+          20.58453321
+        ],
+        [
+          "**2023 (N=2054)",
+          19.89318997
+        ],
+        [
+          "**2026 (N=2327)",
+          18.85714826
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          5.275888878
+        ],
+        [
+          "***2015 (N=1506)",
+          6.125979416
+        ],
+        [
+          "***2019 (N=2108)",
+          4.087835416
+        ],
+        [
+          "***2023 (N=2054)",
+          2.546502905
+        ],
+        [
+          "***2026 (N=2327)",
+          2.985551078
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher nicht einverstanden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#DC440E",
+      "index": 3,
+      "legendIndex": 3,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          10.12391887
+        ],
+        [
+          "2015 (N=1506)",
+          8.091565019
+        ],
+        [
+          "2019 (N=2108)",
+          2.746855326
+        ],
+        [
+          "2023 (N=2054)",
+          4.177923543
+        ],
+        [
+          "2026 (N=2327)",
+          3.285648474
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          8.253730211
+        ],
+        [
+          "*2015 (N=1506)",
+          4.606207835
+        ],
+        [
+          "*2019 (N=2108)",
+          2.148028443
+        ],
+        [
+          "*2023 (N=2054)",
+          3.075056947
+        ],
+        [
+          "*2026 (N=2327)",
+          1.829207142
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          20.90545317
+        ],
+        [
+          "**2015 (N=1506)",
+          12.21997344
+        ],
+        [
+          "**2019 (N=2108)",
+          6.471258539
+        ],
+        [
+          "**2023 (N=2054)",
+          9.143775604
+        ],
+        [
+          "**2026 (N=2327)",
+          7.657453373
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          2.190216479
+        ],
+        [
+          "***2015 (N=1506)",
+          1.068960823
+        ],
+        [
+          "***2019 (N=2108)",
+          1.209580984
+        ],
+        [
+          "***2023 (N=2054)",
+          0.680711018
+        ],
+        [
+          "***2026 (N=2327)",
+          0.594628351
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Überhaupt nicht einverstanden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#C8C8C8",
+      "index": 5,
+      "legendIndex": 1,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          16.09102111
+        ],
+        [
+          "2015 (N=1506)",
+          22.5773551
+        ],
+        [
+          "2019 (N=2108)",
+          41.60848407
+        ],
+        [
+          "2023 (N=2054)",
+          36.95529583
+        ],
+        [
+          "2026 (N=2327)",
+          38.20660421
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          13.51465699
+        ],
+        [
+          "*2015 (N=1506)",
+          20.01791833
+        ],
+        [
+          "*2019 (N=2108)",
+          41.13302428
+        ],
+        [
+          "*2023 (N=2054)",
+          37.80124714
+        ],
+        [
+          "*2026 (N=2327)",
+          37.58251112
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          6.026761214
+        ],
+        [
+          "**2015 (N=1506)",
+          9.805422311
+        ],
+        [
+          "**2019 (N=2108)",
+          34.57052182
+        ],
+        [
+          "**2023 (N=2054)",
+          31.73418078
+        ],
+        [
+          "**2026 (N=2327)",
+          33.84002106
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          0.811120408
+        ],
+        [
+          "***2015 (N=1506)",
+          1.669780876
+        ],
+        [
+          "***2019 (N=2108)",
+          4.611275893
+        ],
+        [
+          "***2023 (N=2054)",
+          6.034279176
+        ],
+        [
+          "***2026 (N=2327)",
+          5.609919921
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Weiss nicht",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#6F6F6F",
+      "index": 6,
+      "legendIndex": 0,
+      "data": [
+        [
+          "+Die Schulen des Kantons Basel-Stadt bereiten die Jugendlichen gut fürs Leben vor",
+          null
+        ],
+        [
+          "2011 (N=1516)",
+          0.353366095
+        ],
+        [
+          "2015 (N=1506)",
+          0
+        ],
+        [
+          "2019 (N=2108)",
+          5.138318336
+        ],
+        [
+          "2023 (N=2054)",
+          13.11057442
+        ],
+        [
+          "2026 (N=2327)",
+          9.088101848
+        ],
+        [
+          "+Die Schulen des Kantons Basel-Stadt sind ein gutes Sprungbrett für das Berufsleben.",
+          null
+        ],
+        [
+          "*2011 (N=1516)",
+          0.118023747
+        ],
+        [
+          "*2015 (N=1506)",
+          0
+        ],
+        [
+          "*2019 (N=2108)",
+          5.453619018
+        ],
+        [
+          "*2023 (N=2054)",
+          13.46214356
+        ],
+        [
+          "*2026 (N=2327)",
+          9.29298285
+        ],
+        [
+          "+Alle Kinder erhalten die gleichen Bildungschancen.",
+          null
+        ],
+        [
+          "**2011 (N=1516)",
+          0.234978232
+        ],
+        [
+          "**2015 (N=1506)",
+          0
+        ],
+        [
+          "**2019 (N=2108)",
+          5.923916509
+        ],
+        [
+          "**2023 (N=2054)",
+          13.20461983
+        ],
+        [
+          "**2026 (N=2327)",
+          9.828572411
+        ],
+        [
+          "+Die Museen sind wichtig für Bildung und Freizeit in Basel.",
+          null
+        ],
+        [
+          "***2011 (N=1516)",
+          0
+        ],
+        [
+          "***2015 (N=1506)",
+          0
+        ],
+        [
+          "***2019 (N=2108)",
+          4.363838161
+        ],
+        [
+          "***2023 (N=2054)",
+          12.60548212
+        ],
+        [
+          "***2026 (N=2327)",
+          9.070857688
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Keine Angabe",
+      "turboThreshold": 0
+    }
+  ],
+  "xAxis": {
+    "type": "category",
+    "uniqueNames": true,
+    "lineColor": "#B9CFD7",
+    "lineWidth": 0.5,
+    "tickLength": 0,
+    "title": {
+      "style": {
+        "color": "#000000"
+      }
+    },
+    "labels": {
+      "rotation": 0,
+      "align": "left",
+      "x": -160,
+      "useHTML": true,
+      "style": {
+        "color": "#000000",
+        "whiteSpace": "nowrap",
+        "textOverflow": "none"
+      },
+      "formatter": function () {
+                    var label = String(this.value);
+
+                    // Prüfen, ob die Beschriftung fett sein soll
+                    var bold = label.charAt(0) === "+";
+
+                    // Steuerzeichen am Anfang entfernen
+                    label = label.replace(/^[+*]+/, "").trim();
+
+                    // Beschriftung fett oder normal ausgeben
+                    if (bold) {
+                        return '<span style="font-weight: bold;">' + label + '</span>';
+                    }
+
+                    return label;
+                }
+    }
+  },
+  "chart": {
+    "events": {
+      "load": function () {
+      var originalLoad =
+        this.options && this.options.chart && this.options.chart.events
+          ? this.options.chart.events.loadBase
+          : null;
+      if (originalLoad) originalLoad.call(this);
+      var chart = this;
+      var shift = chart.chartWidth - 485;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
+      var svg = chart.container.querySelector("svg");
+      if (!svg) return;
+      var sel = [
+        ".pieLegend",
+        ".pieLegendStayeOnZoom",
+        ".pieLegendRecalculateOnZoom",
+        ".pieLegendHideOnZoom",
+        ".pieLegendTitle",
+      ].join(",");
+      // Rects with class="undefined" (addLegendRectangle called without cssClass)
+      // get transparent fill so they don't cover the map
+      svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
+        el.setAttribute("fill", "transparent");
+      });
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
+          var t = el.getAttribute("transform") || "";
+          el.setAttribute(
+            "transform",
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
+            }),
+          );
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
+      });
+    },
+      "loadBase": function () {
+                    this.credits.element.onclick = function () { };
+                    //for top-left legends with no x defined: move legend to x position of first yAxis
+                    if (this['legend']['options']['align'] == 'left' && this['legend']['options']['verticalAlign'] == 'top' && this['legend']['options']['x'] == 0) {
+                        this.update(
+                            {
+                                legend: {
+                                    x: this.yAxis[0].left - this.spacingBox.x - this.legend.padding
+                                }
+                            }
+                        );
+                    }
+                }
+    },
+    "borderColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "inverted": true,
+    "width": null,
+    "height": 713,
+    "marginLeft": 170,
+    "marginRight": 25,
+    "spacingBottom": 40,
+    "zoomType": "xy",
+    "type": "column",
+    "style": {
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif"
+    },
+    "renderTo": "container-22614"
+  },
+  "navigation": {
+    "menuItemStyle": {
+      "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+      "padding": "2px 10px"
+    }
+  },
+  "plotOptions": {
+    "series": {
+      "stacking": "percent",
+      "borderWidth": 0,
+      "dataLabels": {
+        "style": {
+          "fontSize": "10px",
+          "color": "#000000"
+        }
+      }
+    }
+  },
+  "title": {
+    "align": "left",
+    "style": {
+      "fontSize": "14px",
+      "fontWeight": "bold",
+      "color": "#000000"
+    },
+    "text": "Aussagen zur Bildung"
+  },
+  "subtitle": {
+    "align": "left",
+    "style": {
+      "fontSize": "12px",
+      "color": "#000000"
+    },
+    "text": "«Wie stehen Sie zu folgenden Aussagen zur Bildung?», Basel-Stadt"
+  },
+  "yAxis": {
+    "max": 100,
+    "tickInterval": 20,
+    "reversedStacks": false,
+    "gridLineColor": "#B9CFD7",
+    "gridLineWidth": 0.5,
+    "lineColor": "#B9CFD7",
+    "title": {
+      "text": null
+    },
+    "labels": {
+      "format": "{value}%",
+      "rotation": 0,
+      "style": {
+        "color": "#000000"
+      }
+    }
+  },
+  "tooltip": {
+    "pointFormat": "\u003Cspan style=\"color:{point.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.1f}%\u003C\u002Fb\u003E\u003Cbr\u002F\u003E",
+    "shared": false
+  },
+  "legend": {
+    "enabled": true,
+    "reversed": true,
+    "useHTML": false,
+    "layout": "horizontal",
+    "verticalAlign": "top",
+    "align": "left",
+    "symbolRadius": 0,
+    "margin": 0,
+    "padding": 5,
+    "itemDistance": 10,
+    "itemMarginBottom": 5,
+    "itemStyle": {
+      "fontWeight": "normal",
+      "color": "#000000",
+      "width": 115,
+      "textOverflow": "none"
+    },
+    "labelFormatter": function () {
+                return this.name.replace('/ ', '/<br/>');
+            }
+  },
+  "credits": {
+    "enabled": true,
+    "style": {
+      "color": "#000000",
+      "fontSize": "10px",
+      "cursor": "default"
+    },
+    "position": {
+      "align": "left",
+      "verticalAlign": "bottom",
+      "x": 10,
+      "y": -25
+    },
+    "text": "Quelle: Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung.\u003Cbr\u002F\u003EZuletzt geändert: 10.12.2026"
+  },
+  "exporting": {
+    "allowHTML": true,
+    "filename": "22614"
+  }
+}

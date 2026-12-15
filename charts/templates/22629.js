@@ -24,7 +24,7 @@
 
                     // Beschriftung fett oder normal ausgeben
                     if (bold) {
-                        return '<span style="font-weight: bold;">' + label + '</span>';
+                        return '<span style="font-weight: bold; background-color: #fff; padding: 8px;">' + label + '</span>';
                     }
 
                     return label;

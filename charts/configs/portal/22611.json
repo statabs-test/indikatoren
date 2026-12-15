@@ -1,0 +1,1101 @@
+{
+  "series": [
+    {
+      "color": "#007A2F",
+      "index": 5,
+      "legendIndex": 1,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          1059
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          906.66548
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          1121
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          945.69053
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          1004
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          289.1807
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          269.10941
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          287.87743
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          254.19233
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          332.46713
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          530.73074
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          492.82454
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          559.7062
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          549.51771
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          638.52646
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          92.00643
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          128.06978
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          306.38693
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          191.45588
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          112.97486
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          140.3127
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          145.84583
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          63.91137
+        ],
+        [
+          "2023: Parkplatzsituation",
+          87.49489
+        ],
+        [
+          "2026: Parkplatzsituation",
+          111.93464
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Sehr zufrieden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#73B97C",
+      "index": 4,
+      "legendIndex": 2,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          398.18269
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          520.73467
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          810.4899
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          772.8978
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          945.4355
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          687.78942
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          713.33821
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          876.86128
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          720.2003
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          839.24212
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          763.62823
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          838.86116
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          1128
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          1042
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          1219
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          259.91004
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          313.87234
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          777.50946
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          724.63832
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          561.6166
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          437.13332
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          509.58848
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          200.62802
+        ],
+        [
+          "2023: Parkplatzsituation",
+          242.60086
+        ],
+        [
+          "2026: Parkplatzsituation",
+          259.64608
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher zufrieden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#FABD24",
+      "index": 3,
+      "legendIndex": 3,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          40.61957
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          57.28987
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          87.7468
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          97.63262
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          158.30237
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          337.30356
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          277.39351
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          297.1533
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          337.73193
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          374.84656
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          196.44865
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          148.06932
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          231.87945
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          189.93546
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          191.78048
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          156.57469
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          130.81715
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          204.63443
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          250.6302
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          442.23216
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          387.1718
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          438.43848
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          619.6743
+        ],
+        [
+          "2023: Parkplatzsituation",
+          442.8124
+        ],
+        [
+          "2026: Parkplatzsituation",
+          569.11033
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher unzufrieden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#CD9C00",
+      "index": 2,
+      "legendIndex": 4,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          7.96407
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          7.89313
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          21.0632
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          31.70678
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          32.53698
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          60.48271
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          67.70098
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          57.39389
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          84.49805
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          81.16911
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          18.47535
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          16.70719
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          37.1128
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          35.35863
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          34.98879
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          40.60615
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          29.31577
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          38.4554
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          78.93234
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          201.33514
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          222.33264
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          212.58782
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          604.94968
+        ],
+        [
+          "2023: Parkplatzsituation",
+          546.68978
+        ],
+        [
+          "2026: Parkplatzsituation",
+          570.27636
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Sehr unzufrieden",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#C8C8C8",
+      "index": 1,
+      "legendIndex": 5,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          9.60384
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          13.41686
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          34.14015
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          45.15176
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          36.90293
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          139.45971
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          178.45788
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          415.27518
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          438.1025
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          481.11877
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          6.71702
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          9.53779
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          63.03137
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          44.67854
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          61.06896
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          1278
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          1499
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          182.59756
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          260.34327
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          638.5964
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          658.98726
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          796.49661
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          493.58941
+        ],
+        [
+          "2023: Parkplatzsituation",
+          532.39157
+        ],
+        [
+          "2026: Parkplatzsituation",
+          628.18224
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Weiss nicht",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#6F6F6F",
+      "index": 0,
+      "legendIndex": 6,
+      "data": [
+        [
+          "2011: Öffentlicher Verkehr",
+          0.95373
+        ],
+        [
+          "2015: Öffentlicher Verkehr",
+          0
+        ],
+        [
+          "2019: Öffentlicher Verkehr",
+          34.02333
+        ],
+        [
+          "2023: Öffentlicher Verkehr",
+          160.9205
+        ],
+        [
+          "2026: Öffentlicher Verkehr",
+          149.76845
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Velofahrende",
+          1.7839
+        ],
+        [
+          "2015: Verhältnisse für Velofahrende",
+          0
+        ],
+        [
+          "2019: Verhältnisse für Velofahrende",
+          173.43892
+        ],
+        [
+          "2023: Verhältnisse für Velofahrende",
+          219.27489
+        ],
+        [
+          "2026: Verhältnisse für Velofahrende",
+          218.15631
+        ],
+        [
+          "  ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für Fussverkehr",
+          0
+        ],
+        [
+          "2015: Verhältnisse für Fussverkehr",
+          0
+        ],
+        [
+          "2019: Verhältnisse für Fussverkehr",
+          88.50835
+        ],
+        [
+          "2023: Verhältnisse für Fussverkehr",
+          192.71938
+        ],
+        [
+          "2026: Verhältnisse für Fussverkehr",
+          181.24817
+        ],
+        [
+          "   ",
+          null
+        ],
+        [
+          "2023: Verhältnisse für Menschen mit Behinderungen",
+          226.80799
+        ],
+        [
+          "2026: Verhältnisse für Menschen mit Behinderungen",
+          225.85231
+        ],
+        [
+          "    ",
+          null
+        ],
+        [
+          "2011: Verhältnisse für motorisierten Privatverkehr",
+          6.41621
+        ],
+        [
+          "2015: Verhältnisse für motorisierten Privatverkehr",
+          0
+        ],
+        [
+          "2019: Verhältnisse für motorisierten Privatverkehr",
+          151.24483
+        ],
+        [
+          "2023: Verhältnisse für motorisierten Privatverkehr",
+          208.06229
+        ],
+        [
+          "2026: Verhältnisse für motorisierten Privatverkehr",
+          224.04278
+        ],
+        [
+          "     ",
+          null
+        ],
+        [
+          "2019: Parkplatzsituation",
+          125.24722
+        ],
+        [
+          "2023: Parkplatzsituation",
+          202.01049
+        ],
+        [
+          "2026: Parkplatzsituation",
+          187.85035
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Keine Angabe",
+      "turboThreshold": 0
+    }
+  ],
+  "xAxis": {
+    "type": "category",
+    "uniqueNames": true,
+    "lineColor": "#B9CFD7",
+    "lineWidth": 0.5,
+    "tickLength": 0,
+    "title": {
+      "style": {
+        "color": "#000000"
+      }
+    },
+    "labels": {
+      "rotation": 0,
+      "style": {
+        "color": "#000000",
+        "width": 1,
+        "whiteSpace": "nowrap",
+        "textOverflow": "none"
+      },
+      "formatter": function () {
+                    //add sum of observations of visible series to the axis label
+                    var allVisibleSeries = this.chart.series.filter(function (val, i, arr) {
+                        return val.visible;
+                    });
+                    var indexOfCurrentValue = this.axis.names.indexOf(this.value);
+                    var sum = allVisibleSeries.reduce(function (accumulator, series, index, arr) {
+                        return accumulator + series.yData[indexOfCurrentValue];
+                    }, 0);
+                    //use N if all series are visible, otherwise use n
+                    var nString = (this.chart.series.length == allVisibleSeries.length) ? 'N=' : 'n=';
+
+                    var txt = this.value
+                        .replace("mögl.", "m.")
+                        .replace("im ", "")
+                        .replace("am ", "")
+                        .replace("in ", "")
+                        .replace("versorgung", "vers.");
+
+                    //check for value that contains only spaces
+                    sum = Math.round(sum);
+
+return (txt.replace(/\s/g, "") == "")
+    ? txt
+    : txt + ' (' + nString + sum + ')';
+                },
+      "align": "left",
+      "x": -290
+    },
+    "min": 0
+  },
+  "chart": {
+    "events": {
+      "load": function () {
+      var originalLoad =
+        this.options && this.options.chart && this.options.chart.events
+          ? this.options.chart.events.loadBase
+          : null;
+      if (originalLoad) originalLoad.call(this);
+      var chart = this;
+      var shift = chart.chartWidth - 485;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
+      var svg = chart.container.querySelector("svg");
+      if (!svg) return;
+      var sel = [
+        ".pieLegend",
+        ".pieLegendStayeOnZoom",
+        ".pieLegendRecalculateOnZoom",
+        ".pieLegendHideOnZoom",
+        ".pieLegendTitle",
+      ].join(",");
+      // Rects with class="undefined" (addLegendRectangle called without cssClass)
+      // get transparent fill so they don't cover the map
+      svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
+        el.setAttribute("fill", "transparent");
+      });
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
+          var t = el.getAttribute("transform") || "";
+          el.setAttribute(
+            "transform",
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
+            }),
+          );
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
+      });
+    },
+      "loadBase": function() {
+              this.credits.element.onclick = function() {};
+              //for top-left legends with no x defined: move legend to x position of first yAxis
+              if (this['legend']['options']['align'] == 'left' && this['legend']['options']['verticalAlign'] == 'top' && this['legend']['options']['x'] == 0){
+                this.update(
+                  {
+                    legend: {
+                      x: this.yAxis[0].left - this.spacingBox.x - this.legend.padding
+                    }
+                  }
+                );
+              }              
+            }
+    },
+    "borderColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "width": null,
+    "height": 733,
+    "spacing": [
+      10,
+      10,
+      30,
+      10
+    ],
+    "style": {
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif"
+    },
+    "zoomType": "xy",
+    "type": "column",
+    "marginLeft": 300,
+    "inverted": true,
+    "renderTo": "container-22611",
+    "spacingBottom": 40
+  },
+  "title": {
+    "style": {
+      "fontSize": "14px",
+      "fontWeight": "bold",
+      "color": "#000000"
+    },
+    "align": "left",
+    "text": "Zufriedenheit mit Verkehrsaspekten"
+  },
+  "subtitle": {
+    "style": {
+      "fontSize": "12px",
+      "color": "#000000"
+    },
+    "align": "left",
+    "text": "«Wie zufrieden sind Sie mit folgenden Verkehrsaspekten?», Basel-Stadt"
+  },
+  "navigation": {
+    "menuItemStyle": {
+      "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+      "padding": "2px 10px"
+    }
+  },
+  "plotOptions": {
+    "series": {
+      "borderWidth": 0,
+      "dataLabels": {
+        "style": {
+          "fontSize": "10px"
+        }
+      },
+      "stacking": "percent",
+      "pointPadding": 0.05,
+      "groupPadding": 0.02,
+      "shadow": false
+    }
+  },
+  "yAxis": {
+    "tickInterval": 25,
+    "gridLineColor": "#B9CFD7",
+    "gridLineWidth": 0.5,
+    "lineColor": "#B9CFD7",
+    "title": {
+      "style": {
+        "color": "#000000",
+        "fontSize": null
+      },
+      "text": null
+    },
+    "labels": {
+      "format": "{value}%",
+      "style": {
+        "color": "#000000",
+        "whiteSpace": "nowrap",
+        "textOverflow": "none"
+      }
+    }
+  },
+  "tooltip": {
+    "pointFormat": "\u003Cspan style=\"color:{point.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.0f}\u003C\u002Fb\u003E ({point.percentage:,.1f}%)\u003Cbr\u002F\u003E",
+    "shared": false
+  },
+  "credits": {
+    "enabled": true,
+    "style": {
+      "color": "#000000",
+      "fontSize": "10px",
+      "cursor": "default"
+    },
+    "position": {
+      "align": "left",
+      "verticalAlign": "bottom",
+      "x": 10,
+      "y": -25
+    },
+    "text": "Quelle: Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung.\u003Cbr\u002F\u003EZuletzt geändert: 10.12.2026"
+  },
+  "legend": {
+    "layout": "horizontal",
+    "verticalAlign": "top",
+    "itemMarginBottom": 5,
+    "align": "left",
+    "useHTML": false,
+    "itemStyle": {
+      "fontWeight": "normal",
+      "textOverflow": null
+    },
+    "symbolRadius": 0,
+    "labelFormatter": function () {
+            return this.name.replace('/ ', '/<br/>');
+        },
+    "padding": 0,
+    "itemDistance": 5
+  },
+  "exporting": {
+    "filename": "22611"
+  }
+}

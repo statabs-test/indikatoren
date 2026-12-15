@@ -1,0 +1,727 @@
+{
+  "series": [
+    {
+      "color": "#923F8D",
+      "index": 5,
+      "legendIndex": 1,
+      "data": [
+        [
+          "18-29",
+          120.47824
+        ],
+        [
+          "30-39",
+          128.96359
+        ],
+        [
+          "40-49",
+          146.33325
+        ],
+        [
+          "50-59",
+          116.25331
+        ],
+        [
+          "60-69",
+          82.75409
+        ],
+        [
+          "70 u.m.",
+          58.58992
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2003",
+          608
+        ],
+        [
+          "2005",
+          685
+        ],
+        [
+          "2007",
+          616
+        ],
+        [
+          "2011",
+          704.81082
+        ],
+        [
+          "2015",
+          652.23566
+        ],
+        [
+          "2019",
+          696.3491
+        ],
+        [
+          "2023",
+          522.61519
+        ],
+        [
+          "2026",
+          653.3724
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Sehr gut",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#B375AB",
+      "index": 4,
+      "legendIndex": 2,
+      "data": [
+        [
+          "18-29",
+          131.52491
+        ],
+        [
+          "30-39",
+          207.87228
+        ],
+        [
+          "40-49",
+          199.40904
+        ],
+        [
+          "50-59",
+          158.3194
+        ],
+        [
+          "60-69",
+          187.67394
+        ],
+        [
+          "70 u.m.",
+          236.6644
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2003",
+          684
+        ],
+        [
+          "2005",
+          654
+        ],
+        [
+          "2007",
+          690
+        ],
+        [
+          "2011",
+          631.35202
+        ],
+        [
+          "2015",
+          673.1834
+        ],
+        [
+          "2019",
+          1096
+        ],
+        [
+          "2023",
+          950.27159
+        ],
+        [
+          "2026",
+          1121
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher gut",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#FABD24",
+      "index": 3,
+      "legendIndex": 3,
+      "data": [
+        [
+          "18-29",
+          18.3313
+        ],
+        [
+          "30-39",
+          24.91753
+        ],
+        [
+          "40-49",
+          30.53861
+        ],
+        [
+          "50-59",
+          37.19311
+        ],
+        [
+          "60-69",
+          27.78391
+        ],
+        [
+          "70 u.m.",
+          66.66736
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2003",
+          164
+        ],
+        [
+          "2005",
+          151
+        ],
+        [
+          "2007",
+          182
+        ],
+        [
+          "2011",
+          143.6965
+        ],
+        [
+          "2015",
+          138.25526
+        ],
+        [
+          "2019",
+          220.78194
+        ],
+        [
+          "2023",
+          178.6286
+        ],
+        [
+          "2026",
+          205.43181
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Eher nicht gut",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#008AC3",
+      "index": 2,
+      "legendIndex": 4,
+      "data": [
+        [
+          "18-29",
+          3.20077
+        ],
+        [
+          "30-39",
+          6.76514
+        ],
+        [
+          "40-49",
+          5.56946
+        ],
+        [
+          "50-59",
+          9.4591
+        ],
+        [
+          "60-69",
+          5.0839
+        ],
+        [
+          "70 u.m.",
+          11.29628
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2003",
+          37
+        ],
+        [
+          "2005",
+          19
+        ],
+        [
+          "2007",
+          20
+        ],
+        [
+          "2011",
+          35.39023
+        ],
+        [
+          "2015",
+          39.83428
+        ],
+        [
+          "2019",
+          38.89592
+        ],
+        [
+          "2023",
+          41.54467
+        ],
+        [
+          "2026",
+          41.37465
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Gar nicht gut",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#C8C8C8",
+      "index": 1,
+      "legendIndex": 5,
+      "data": [
+        [
+          "18-29",
+          1.58395
+        ],
+        [
+          "30-39",
+          0.55642
+        ],
+        [
+          "40-49",
+          4.57049
+        ],
+        [
+          "50-59",
+          1.87368
+        ],
+        [
+          "60-69",
+          1.28099
+        ],
+        [
+          "70 u.m.",
+          1.24114
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "2003",
+          4
+        ],
+        [
+          "2005",
+          1
+        ],
+        [
+          "2007",
+          1
+        ],
+        [
+          "2011",
+          0.75042
+        ],
+        [
+          "2015",
+          2.4914
+        ],
+        [
+          "2019",
+          16.93017
+        ],
+        [
+          "2023",
+          11.89374
+        ],
+        [
+          "2026",
+          11.10668
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Weiss nicht",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#6F6F6F",
+      "index": 0,
+      "legendIndex": 6,
+      "data": [
+        [
+          "18-29",
+          85.61381
+        ],
+        [
+          "30-39",
+          70.2129
+        ],
+        [
+          "40-49",
+          54.47389
+        ],
+        [
+          "50-59",
+          34.79073
+        ],
+        [
+          "60-69",
+          26.50291
+        ],
+        [
+          "70 u.m.",
+          22.65626
+        ],
+        [
+          " ",
+          undefined
+        ],
+        [
+          "2003",
+          0
+        ],
+        [
+          "2005",
+          0
+        ],
+        [
+          "2007",
+          0
+        ],
+        [
+          "2011",
+          0
+        ],
+        [
+          "2015",
+          0
+        ],
+        [
+          "2019",
+          38.99659
+        ],
+        [
+          "2023",
+          349.04621
+        ],
+        [
+          "2026",
+          294.2505
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Keine Angabe",
+      "turboThreshold": 0
+    }
+  ],
+  "xAxis": {
+    "type": "category",
+    "uniqueNames": true,
+    "lineColor": "#B9CFD7",
+    "lineWidth": 0.5,
+    "tickLength": 0,
+    "title": {
+      "style": {
+        "color": "#000000"
+      }
+    },
+    "labels": {
+      "rotation": 0,
+      "style": {
+        "color": "#000000",
+        "width": 1,
+        "whiteSpace": "nowrap",
+        "textOverflow": "none"
+      },
+      "formatter": function() {
+                //add sum of observations of visible series to the axis label
+                var allVisibleSeries = this.chart.series.filter(function(val, i, arr){
+                    return val.visible;
+                });
+                var indexOfCurrentValue = this.axis.names.indexOf(this.value);
+                var sum = allVisibleSeries.reduce(function(accumulator, series, index, arr){
+                    return accumulator + series.yData[indexOfCurrentValue];
+                }, 0);
+                //use N if all series are visible, otherwise use n
+               var nString = (this.chart.series.length == allVisibleSeries.length && sum >= 1000) ? 'N=' : 'n=';
+                var formattedSum = Highcharts.numberFormat(sum, 0, ",", "")
+                //check for value that contains only spaces
+            	return (this.value.replace(/\s/g,"") == "") ? this.value : this.value + ' (' + nString + formattedSum + ')';
+            },
+      "align": "left",
+      "x": -110
+    }
+  },
+  "chart": {
+    "events": {
+      "load": function () {
+      var originalLoad =
+        this.options && this.options.chart && this.options.chart.events
+          ? this.options.chart.events.loadBase
+          : null;
+      if (originalLoad) originalLoad.call(this);
+      var chart = this;
+      var shift = chart.chartWidth - 485;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
+      var svg = chart.container.querySelector("svg");
+      if (!svg) return;
+      var sel = [
+        ".pieLegend",
+        ".pieLegendStayeOnZoom",
+        ".pieLegendRecalculateOnZoom",
+        ".pieLegendHideOnZoom",
+        ".pieLegendTitle",
+      ].join(",");
+      // Rects with class="undefined" (addLegendRectangle called without cssClass)
+      // get transparent fill so they don't cover the map
+      svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
+        el.setAttribute("fill", "transparent");
+      });
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
+          var t = el.getAttribute("transform") || "";
+          el.setAttribute(
+            "transform",
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
+            }),
+          );
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
+      });
+    },
+      "loadBase": function() {
+              this.credits.element.onclick = function() {};
+              //for top-left legends with no x defined: move legend to x position of first yAxis
+              if (this['legend']['options']['align'] == 'left' && this['legend']['options']['verticalAlign'] == 'top' && this['legend']['options']['x'] == 0){
+                this.update(
+                  {
+                    legend: {
+                      x: this.yAxis[0].left - this.spacingBox.x - this.legend.padding
+                    }
+                  }
+                );
+              }              
+            }
+    },
+    "borderColor": "#ffffff",
+    "backgroundColor": "#ffffff",
+    "width": null,
+    "height": 428,
+    "spacing": [
+      10,
+      10,
+      30,
+      10
+    ],
+    "style": {
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif"
+    },
+    "zoomType": "xy",
+    "type": "column",
+    "marginLeft": 125,
+    "inverted": true,
+    "renderTo": "container-22621",
+    "spacingBottom": 40
+  },
+  "title": {
+    "style": {
+      "fontSize": "14px",
+      "fontWeight": "bold",
+      "color": "#000000"
+    },
+    "align": "left",
+    "text": "Empfundene gesundheitliche Verfassung"
+  },
+  "subtitle": {
+    "style": {
+      "fontSize": "12px",
+      "color": "#000000"
+    },
+    "align": "left",
+    "text": "«Wie fühlen Sie sich zurzeit gesundheitlich?», nach Altersgruppe 2026 und Befragungsjahr, Basel-Stadt"
+  },
+  "navigation": {
+    "menuItemStyle": {
+      "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+      "padding": "2px 10px"
+    }
+  },
+  "plotOptions": {
+    "series": {
+      "borderWidth": 0,
+      "dataLabels": {
+        "style": {
+          "fontSize": "10px"
+        }
+      },
+      "stacking": "percent"
+    },
+    "column": {
+      "groupPadding": 0
+    }
+  },
+  "yAxis": {
+    "tickInterval": 25,
+    "gridLineColor": "#B9CFD7",
+    "gridLineWidth": 0.5,
+    "lineColor": "#B9CFD7",
+    "title": {
+      "style": {
+        "color": "#000000",
+        "fontSize": null
+      },
+      "text": null
+    },
+    "labels": {
+      "format": "{value}%",
+      "style": {
+        "color": "#000000",
+        "whiteSpace": "nowrap",
+        "textOverflow": "none"
+      }
+    }
+  },
+  "tooltip": {
+    "pointFormat": "\u003Cspan style=\"color:{point.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.0f}\u003C\u002Fb\u003E ({point.percentage:,.1f}%)\u003Cbr\u002F\u003E",
+    "shared": false
+  },
+  "credits": {
+    "enabled": true,
+    "style": {
+      "color": "#000000",
+      "fontSize": "10px",
+      "cursor": "default"
+    },
+    "position": {
+      "align": "left",
+      "verticalAlign": "bottom",
+      "x": 10,
+      "y": -25
+    },
+    "text": "Quelle: Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung.\u003Cbr\u002F\u003EZuletzt geändert: 10.12.2026"
+  },
+  "legend": {
+    "layout": "vertical",
+    "verticalAlign": "middle",
+    "itemMarginBottom": 5,
+    "align": "right",
+    "useHTML": false,
+    "itemStyle": {
+      "fontWeight": "normal",
+      "textOverflow": null
+    },
+    "symbolRadius": 0,
+    "labelFormatter": function () {
+            return this.name.replace('/', '/<br/>');
+        }
+  },
+  "exporting": {
+    "filename": "22621"
+  }
+}
