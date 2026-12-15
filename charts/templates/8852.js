@@ -36,7 +36,7 @@
 						return accumulator + series.yData[indexOfCurrentValue];
 					}, 0);
 					//use N if all series are visible, otherwise use n
-					var nString = (this.chart.series.length == allVisibleSeries.length) ? 'N=' : 'n=';
+					var nString = (this.chart.series.length == allVisibleSeries.length) ? 'n=' : 'n=';
 
 
 					//console.log(this.chart.series);
