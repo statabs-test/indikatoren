@@ -6131,8 +6131,8 @@ var indikatoren = [
 		"children": [],
 		"title": "Aussagen zur Bildung",
 		"subtitle": "«Wie stehen Sie zu folgenden Aussagen zur Bildung?», Basel-Stadt",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"lesehilfe": "35,7% sind 2026 mit der Aussage sehr oder eher einverstanden, dass die Schulen die Jugendlichen gut aufs Leben vorbereiten. 33,5% sind dieser Aussage nicht einverstanden.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2019 wurde nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
@@ -6321,8 +6321,8 @@ var indikatoren = [
 		"children": [],
 		"title": "Aussagen zur Chancengleichheit",
 		"subtitle": "«Wie stehen Sie zu folgenden Aussagen zur Chancengleichheit?», Basel-Stadt",
-		"lesehilfe": "<bitte Kommentar erfassen>",
-		"erlaeuterungen": "",
+		"lesehilfe": "Drei Viertel stimmen 2026 sehr oder eher zu, dass die über das Thema Chancengleichheit weiterhin wichtig ist. 36,1% sind einverstanden mit der Aussage, dass die kantonalen Behörden  die Chancengleichheit zielstrebig voran treiben.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Seit 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppe (2019 wurde nachgewichtet; die Werte weichen daher von früher publizierten ab).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
 		],
