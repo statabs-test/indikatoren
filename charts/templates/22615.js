@@ -22,6 +22,7 @@
                 var formattedSum = Highcharts.numberFormat(sum, 0, ",", "")
                 //check for value that contains only spaces
             	return (this.value.replace(/\s/g,"") == "") ? this.value : this.value + ' (' + nString + formattedSum + ')';
+                //Alternative: return (this.value.replace(/\s/g,"") == "" || sum === 0)     ? this.value     : this.value + ' (' + nString + formattedSum + ')';
             }
         } 
       },  
