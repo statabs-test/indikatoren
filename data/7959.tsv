@@ -1,6 +1,6 @@
-﻿"CityDescr"	"Gesamte Agglomeration"	"Kernstadt"	"Übrige Agglomerationsgemeinden Schweiz"	"Agglomerationsgemeinden Deutschland"	"Agglomerationsgemeinden Frankreich"
-Basel	-1.329	-1.052	-1.271	-2.892	1.277
-Bern	-0.22	1.765	-1.116		
-Genf	4.16	2.778	2.955		6.099
-Lausanne	3.232	3.549	3.083		
-Zürich	2.172	2.661	1.968		
+CityDescr	Gesamte Agglomeration	Kernstadt	Übrige Agglomerationsgemeinden Schweiz	Agglomerationsgemeinden Deutschland	Agglomerationsgemeinden Frankreich
+Basel	-1.50724440591339	-0.34571770996594076	-1.3927827593575204	-3.322213590458391	-0.01968658949524027
+Bern	0.1502143443143904	1.8809569833316395	-0.6304303357712193		
+Genf	3.84414220740868	2.8600863422292004	2.50906464750247		5.69556312624245
+Lausanne	3.1153702124587808	3.330551980653061	3.014562656525369		
+Zürich	2.21544552926677	3.051054308766661	1.8660746840429603		

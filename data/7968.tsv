@@ -1,23 +1,23 @@
-﻿Aggloteile2	1. Sektor	2. Sektor	3. Sektor
-Basel: Agglomeration	5010	117586	368764
-Basel: Kernstadt	37	32976	161115
-Basel: Übrige Agglomeration CH	3945	51154	139845
-Basel: Agglomeration D	560	25856	47759
-Basel: Agglomeration F	468	7600	20045
-......			
-Bern: Agglomeration	7583	41230	287870
-Bern: Kernstadt	296	14551	182452
-Bern: Übrige Agglomeration CH	7287	26679	105418
-.........			
-Genf: Agglomeration	5255	73903	445309
-Genf: Kernstadt	35	10369	182727
-Genf: Übrige Agglomeration CH	3370	46916	187262
-Genf: Agglomeration F	1850	16618	75320
-.............			
-Lausanne: Agglomeration	4581	40436	249279
-Lausanne: Kernstadt	111	6509	124284
-Lausanne: Übrige Agglomeration CH	4470	33927	124995
-................			
-Zürich: Agglomeration	9527	129604	920211
-Zürich: Kernstadt	186	27412	509382
-Zürich: Übrige Agglomeration CH	9341	102192	410829
+Agglo	CityDescr	1. Sektor	2. Sektor	3. Sektor
+Basel: Agglomeration	Basel	4902	119053	369453
+Basel: Kernstadt	Basel	49	33117	161008
+Basel: Übrige Agglomeration CH	Basel	3869	52577	140221
+Basel: Agglomeration D	Basel	539	25624	48161
+Basel: Agglomeration F	Basel	445	7735	20063
+.				
+Bern: Agglomeration	Bern	7442	41070	294940
+Bern: Kernstadt	Bern	286	14534	186977
+Bern: Übrige Agglomeration CH	Bern	7156	26536	107963
+..				
+Genf: Agglomeration	Genf	5240	76224	455128
+Genf: Kernstadt	Genf	43	10483	184692
+Genf: Übrige Agglomeration CH	Genf	3306	48283	192784
+Genf: Agglomeration F	Genf	1891	17458	77652
+...				
+Lausanne: Agglomeration	Lausanne	4538	40732	253215
+Lausanne: Kernstadt	Lausanne	120	6468	125393
+Lausanne: Übrige Agglomeration CH	Lausanne	4418	34264	127822
+....				
+Zürich: Agglomeration	Zürich	9497	130408	939011
+Zürich: Kernstadt	Zürich	208	28263	517467
+Zürich: Übrige Agglomeration CH	Zürich	9289	102145	421544

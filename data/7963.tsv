@@ -1,23 +1,23 @@
-﻿Aggloteile2	Obligatorische Schule	Sekundarstufe II	Tertiärstufe
-Basel: Agglomeration	71356	190343	215612
-Basel: Kernstadt	15289	26678	58935
-Basel: Übrige Agglomeration CH	24483	81877	98439
-Basel: Agglomeration D	23200	55450	37590
-Basel: Agglomeration F	8384	26338	20647
-......			
-Bern: Agglomeration	23673	87243	123921
-Bern: Kernstadt	7731	21488	50577
-Bern: Übrige Agglomeration CH	15942	65755	73344
-.........			
-Genf: Agglomeration	88935	185449	260204
-Genf: Kernstadt	21277	26516	59156
-Genf: Übrige Agglomeration CH	38002	69663	97713
-Genf: Agglomeration F	29656	89270	103335
-.............			
-Lausanne: Agglomeration	43353	84733	120261
-Lausanne: Kernstadt	15889	23073	43841
-Lausanne: Übrige Agglomeration CH	27464	61660	76419
-................			
-Zürich: Agglomeration	98466	271279	469140
-Zürich: Kernstadt	27424	57982	179545
-Zürich: Übrige Agglomeration CH	71042	213296	289595
+Agglo	CityDescr	Obligatorische Schule	Sekundarstufe II	Tertiärstufe
+Basel: Agglomeration	Basel	70127.970352905	193078.989317238	217563.592078392
+Basel: Kernstadt	Basel	15178.054132346	26749.600825336	60827.28754368
+Basel: Übrige Agglomeration CH	Basel	23134.916220559	84684.388491902	98021.3045347122
+Basel: Agglomeration D	Basel	23200	55450	37590
+Basel: Agglomeration F	Basel	8615	26195	21125
+.				
+Bern: Agglomeration	Bern	25989.066420897	88329.3774638909	128055.129271763
+Bern: Kernstadt	Bern	8085.362355105	21656.006192031	51249.631452862
+Bern: Übrige Agglomeration CH	Bern	17903.704065792	66673.3712718599	76805.497818901
+..				
+Genf: Agglomeration	Genf	88816.494478148	188723.193059913	267619.56708195
+Genf: Kernstadt	Genf	21732.131256362	28786.055143191	57985.8136004462
+Genf: Übrige Agglomeration CH	Genf	37328.363221786	69962.137916722	102397.753481504
+Genf: Agglomeration F	Genf	29756	89975	107236
+...				
+Lausanne: Agglomeration	Lausanne	42319.465673523	82980.6709629779	125102.715472757
+Lausanne: Kernstadt	Lausanne	15456.707275782	21678.0843423769	47103.208381827
+Lausanne: Übrige Agglomeration CH	Lausanne	26862.758397741	61302.586620601	77999.5070909299
+....				
+Zürich: Agglomeration	Zürich	98407.5256878301	266211.936605739	483139.836054244
+Zürich: Kernstadt	Zürich	26739.960011827	57093.786967799	184973.25302043
+Zürich: Übrige Agglomeration CH	Zürich	71667.5656760031	209118.14963794	298166.583033814
