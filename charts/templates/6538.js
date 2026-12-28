@@ -2,13 +2,13 @@
     return {
     series: [
         {
-            color: "rgb(231, 207, 226)",
+            color: "rgb(182, 237, 250)",
         },
         {
-            color: "rgb(180, 117, 171)",
+            color: "rgb(81, 185, 218)",
         },
         {
-            color: "rgb(103, 39, 115)",
+            color: "rgb(14, 129, 167)",
             type: 'scatter',
             marker: {
                 symbol: 'diamond', 

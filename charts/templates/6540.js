@@ -43,13 +43,13 @@
     },
     "series": [
       {
-        color: 'rgb(220, 68, 14)',
+        color: 'rgb(182, 237, 250)',
       },
       {
-        color: 'rgb(68, 141, 43)',
+        color: 'rgb(81, 185, 218)',
       },
       {
-        color: 'rgb(250, 189, 36)',
+        color: 'rgb(27, 82, 104)', 
       },
     ],
     "legend": {
