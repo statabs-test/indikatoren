@@ -24,31 +24,29 @@
       "series": [
         {
             stack: 1,
-            color: 'rgb(255, 159, 146)'
+            color: 'rgb(255, 159, 146)',
+            visible: false
         },
         {
             stack: 1,
-            color: 'rgb(133, 212, 238)'
+            color: 'rgb(133, 212, 238)',
+            visible: false
         },
         {
             stack: 2,
-            color: 'rgb(255, 30, 0)',
-            visible: true
+            color: 'rgb(255, 30, 0)'
         },
         {
             stack: 2,
-            color: 'rgb(7, 155, 202)',
-            visible: true
+            color: 'rgb(7, 155, 202)'
         },
         {
             stack: 3,
-            color: 'rgb(176, 0, 0)',
-            visible: true
+            color: 'rgb(176, 0, 0)'
         },
         {
             stack: 3,
-            color: 'rgb(20, 108, 139)',
-            visible: true
+            color: 'rgb(20, 108, 139)'
         }
       ],
       "legend": {
