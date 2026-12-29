@@ -32,19 +32,23 @@
         },
         {
             stack: 2,
-            color: 'rgb(255, 30, 0)'
+            color: 'rgb(255, 30, 0)',
+            visible: true,
         },
         {
             stack: 2,
-            color: 'rgb(7, 155, 202)'
-        },
-                {
-            stack: 3,
-            color: 'rgb(176, 0, 0)'
+            color: 'rgb(7, 155, 202)',
+            visible: true,
         },
         {
             stack: 3,
-            color: 'rgb(20, 108, 139)'
+            color: 'rgb(176, 0, 0)',
+            visible: true,
+        },
+        {
+            stack: 3,
+            color: 'rgb(20, 108, 139)',
+            visible: true,
         }
       ],
       "legend": {
