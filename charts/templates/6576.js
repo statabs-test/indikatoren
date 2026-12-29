@@ -33,22 +33,22 @@
         {
             stack: 2,
             color: 'rgb(255, 30, 0)',
-            visible: true,
+            visible: true
         },
         {
             stack: 2,
             color: 'rgb(7, 155, 202)',
-            visible: true,
+            visible: true
         },
         {
             stack: 3,
             color: 'rgb(176, 0, 0)',
-            visible: true,
+            visible: true
         },
         {
             stack: 3,
             color: 'rgb(20, 108, 139)',
-            visible: true,
+            visible: true
         }
       ],
       "legend": {
