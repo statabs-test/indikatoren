@@ -63,10 +63,10 @@
   },
  "series": [
    {
-     color: 'rgb(255, 128, 40)'
+     color: 'rgb(182, 237, 250)'
    }, 
    {
-     color: 'rgb(0, 122, 47)',
+     color: 'rgb(27, 82, 104)',
      yAxis: 1
    }
 	  ],

@@ -6,13 +6,13 @@
     return {
     series: [
         {
-            color: "rgb(168, 196, 203)",
+            color: "rgb(182, 237, 250)",
         },
         {
-            color: "rgb(105, 146, 155)",
+            color: "rgb(81, 185, 218)",
         },
         {
-            color: "rgb(176, 0, 0)",
+            color: "rgb(14, 129, 167)",
             type: 'scatter',
             marker: {
                 symbol: 'diamond', 
@@ -22,7 +22,7 @@
             pointRange: 1
         },
         {
-            color: "rgb(220, 68, 14)",
+            color: "rgb(30, 69, 87)",
             type: 'scatter',
             marker: {
                 symbol: 'diamond', 
