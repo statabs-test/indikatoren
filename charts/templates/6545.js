@@ -24,11 +24,13 @@
       "series": [
                 {
             stack: 1,
-            color: 'rgb(255, 159, 146)'
+            color: 'rgb(255, 159, 146)',
+            visible: false
         },
         {
             stack: 1,
-            color: 'rgb(133, 212, 238)'
+            color: 'rgb(133, 212, 238)',
+            visible: false
         },
         {
             stack: 2,
